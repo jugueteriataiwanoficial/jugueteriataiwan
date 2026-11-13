@@ -22,7 +22,7 @@ ENV = {
     "ML_PRECIO_REDONDEO": "100",
     "ML_COMISION_PCT": "15",
     "ML_PASARELA_PCT": "5",
-    "ML_ENVIO_COSTO": "23000",
+    "ML_ENVIO_COSTO": "10000",
     "ML_MARGEN_MINIMO": "0.25",
     "ML_STOCK_MINIMO": "2",
     "ML_STOCK_MAXIMO": "99",
@@ -51,6 +51,10 @@ class FakeSession:
     def post(self, ruta, datos):
         self.llamadas.append(ruta)
         return 200, {"id": "M-NUEVO"}
+
+    def put(self, ruta, datos):
+        self.llamadas.append(ruta)
+        return 200, {}
 
     def get(self, ruta):
         self.llamadas.append(ruta)
@@ -105,11 +109,11 @@ def attr(aid, value_type="string", values=None, required=True):
 
 def probar_precio_y_rentabilidad():
     print("\nPRECIO Y RENTABILIDAD")
-    # Formula: (Precio5 + 23000) / 0.80, redondeado a 100
-    check("precio5 10000 -> (10000+23000)/0.80 = 41250 -> 41300",
-          c.precio_ml({"precio5": 10000}, ENV) == 41300)
-    check("precio5 8000 -> (8000+23000)/0.80 = 38750 -> 38800",
-          c.precio_ml({"precio5": 8000}, ENV) == 38800)
+    # Formula: (Precio5 + 10000) / 0.80, redondeado a 100
+    check("precio5 10000 -> (10000+10000)/0.80 = 25000 -> 25000",
+          c.precio_ml({"precio5": 10000}, ENV) == 25000)
+    check("precio5 8000 -> (8000+10000)/0.80 = 22500 -> 22500",
+          c.precio_ml({"precio5": 8000}, ENV) == 22500)
     check("sin precio5 no hay precio",
           c.precio_ml({"precio_detal": 10000}, ENV) == 0)
     # Rentabilidad con comision 15% + pasarela 5% = 20% total
@@ -404,12 +408,18 @@ def probar_alcance_descripcion_ignorados():
     check("didactico si es alta",
           c.elegible_para_alta(p, est, ENV) is not None)
 
-    crudo = "Texto Dropi\n\n-----------------------\nPie tienda\nWhatsApp 3106988465"
+    crudo = ("Carrito de juguete resistente para ninos pequenos.\n\n"
+             "Caracteristicas:\n"
+             "• Empaque sellado individual, listo para regalar.\n"
+             "• Colores vivos atoxicos con detalles suaves.\n"
+             "• Ruedas silenciosas para pisos de casa.\n\n"
+             "-----------------------\nPie tienda\nWhatsApp 3106988465")
     limpio = c.sin_pie_dropi(crudo)
     check("quita pie y WhatsApp Dropi",
-          limpio == "Texto Dropi" and "3106988465" not in limpio, repr(limpio))
+          "3106988465" not in limpio and "Empaque sellado" in limpio, repr(limpio))
     check("usa descripcion Dropi",
-          c.descripcion_ml({"sku": "X"}, "X", crudo) == "Texto Dropi")
+          c.descripcion_ml({"sku": "X", "categoria_web": "jugueteria"},
+                           "X", "", crudo) == limpio)
 
     est2 = c.normalizar_estado({
         "listings": {"X": {"listing_id": "M-X", "estado": "active"}},
@@ -421,6 +431,117 @@ def probar_alcance_descripcion_ignorados():
     check("ignorado no se reactiva ni se da de alta",
           ("activar", "X") not in tipos and not altas,
           str((tipos, altas)))
+
+
+def probar_descripciones_ml():
+    print("\nDESCRIPCIONES ML (fase C, comprador final)")
+    copys = ("Carrito de mano para ninos, resistente y colorido.\n"
+             "Ideal para revendedores que buscan productos faciles de exhibir.\n"
+             "Caracteristicas:\n"
+             "• Manillar facil de girar.\n"
+             "• Colores vivos con detalles de madera.\n"
+             "• Empaque sellado listo para regalar.")
+    limpio = c.sin_enfoque_revendedor(copys)
+    check("quita la linea de revendedores",
+          "revendedores" not in limpio and "Manillar" in limpio, repr(limpio))
+    check("texto corto sin sustancia no sirve",
+          c.sin_enfoque_revendedor("Carrito bonito") == "")
+    check("mayorista tambien sale",
+          "mayorista" not in (c.sin_enfoque_revendedor(
+              "Carrito para ninos.\nExclusivo para mayoristas del sector.\n"
+              "• Ruedas de goma silenciosa.\n• Madera pintada a mano.\n"
+              "• Empaque individual sellado.")))
+
+    p = {"sku": "X", "nombre": "PRODUCTO", "categoria_web": "jugueteria"}
+    texto_ml = ("Copy propio de ML para el comprador final.\n"
+                "Caracteristicas:\n" + "• Detalle visible en la foto.\n" * 5)
+    texto_ml = texto_ml.strip()
+    texto_dropi = ("Copy dropi con detalle real del producto.\n"
+                   + "• Linea dropi con dato de la foto.\n" * 6).strip()
+    check("copy ML manda sobre Dropi",
+          c.descripcion_ml(p, "T", texto_ml, texto_dropi) == texto_ml)
+    check("sin copy ML usa Dropi limpio",
+          c.descripcion_ml(p, "T", "", texto_dropi) == texto_dropi)
+    dropi_reventa = ("Juguete de arrastre para ninos pequenos.\n"
+                     "Atractivo para revendedores y mayoristas.\n"
+                     "Caracteristicas:\n"
+                     "• Cuerpo de madera pintada a mano.\n"
+                     "• Ruedas silenciosas con banda de goma.\n"
+                     "• Empaque individual sellado.")
+    salida = c.descripcion_ml(p, "T", "", dropi_reventa)
+    check("dropi se limpia de reventa",
+          "revendedores" not in salida and "madera pintada" in salida,
+          repr(salida[:60]))
+    fb = c.descripcion_ml({"sku": "00711", "nombre": "PIANO",
+                           "categoria_web": "jugueteria"}, "Piano", "", "")
+    check("fallback trae referencia y marca",
+          "Referencia: 00711" in fb and "Marca:" in fb, repr(fb[:80]))
+    check("fallback sin lenguaje de reventa",
+          not any(x in fb.lower() for x in c.PALABRAS_REVENDEDOR))
+
+
+def probar_titulos_user_products():
+    print("\nTITULOS USER PRODUCTS")
+    check("UP usa family_name",
+          c.payload_titulo_para({"user_product_id": "MCOU1"}, "T") ==
+          {"family_name": "T"})
+    check("legacy usa title",
+          c.payload_titulo_para({}, "T") == {"title": "T"})
+    hub = {"productos": [{"sku": "A", "nombre": "NUEVO A"}]}
+    est = c.normalizar_estado({"listings": {
+        "A": {"listing_id": "L-A", "origen": "catalogo", "estado": "active",
+              "titulo": "Viejo",
+              "titulo_error": {"deseado": "Nuevo A"}}}})
+    tareas = c.tareas_titulo(est, hub, ENV, curados={"A": "Nuevo A"})
+    check("salta el mismo titulo ya rechazado", tareas == [], str(tareas))
+    est["listings"]["A"]["titulo_error"] = {"deseado": "Otro titulo"}
+    tareas = c.tareas_titulo(est, hub, ENV, curados={"A": "Nuevo A"})
+    check("reintenta si el deseado cambio",
+          bool(tareas) and tareas[0]["sku"] == "A", str(tareas))
+
+
+def probar_sincronizar_descripciones():
+    print("\nSINCRONIZAR DESCRIPCIONES (idempotente)")
+    hub = {"productos": [{"sku": "A", "nombre": "Producto A",
+                          "categoria_web": "jugueteria"}]}
+    est = c.normalizar_estado({"listings": {
+        "A": {"listing_id": "L-A", "origen": "catalogo", "estado": "active",
+              "titulo": "Producto A"}}})
+    s = FakeSession({})
+    fallos = c.sincronizar_descripciones(s, est, hub, ENV)
+    check("primera pasada actualiza",
+          fallos == 0 and "desc_sha" in est["listings"]["A"],
+          str((fallos, est["listings"]["A"].get("desc_sha"))))
+    n1 = len(s.llamadas)
+    fallos2 = c.sincronizar_descripciones(s, est, hub, ENV)
+    check("segunda pasada no toca nada",
+          fallos2 == 0 and len(s.llamadas) == n1, str(len(s.llamadas)))
+    check("usa PUT de description",
+          any(x.endswith("/description") for x in s.llamadas),
+          str(s.llamadas))
+
+
+def probar_plan_actualiza_ambos():
+    print("\nPLAN: PRICE Y STOCK JUNTOS")
+    hub = {"productos": [producto("G", precio=10000)]}
+    est = c.normalizar_estado({"listings": {
+        "G": {"listing_id": "G", "origen": "catalogo", "estado": "active",
+              "precio": 11500, "stock_publicado": 10}}})
+    acciones, altas = c.construir_plan(hub, est, ENV, 5)
+    a = next(x for x in acciones
+             if x["sku"] == "G" and x["tipo"] == "actualizar")
+    check("cambia price y stock juntos",
+          "price" in a["cambios"] and "available_quantity" in a["cambios"],
+          str(a["cambios"]))
+    est2 = c.normalizar_estado({"listings": {
+        "G": {"listing_id": "G", "origen": "catalogo", "estado": "active",
+              "precio": a["cambios"]["price"], "stock_publicado": 5}}})
+    acciones2, _ = c.construir_plan(hub, est2, ENV, 5)
+    a2 = next(x for x in acciones2
+              if x["sku"] == "G" and x["tipo"] == "actualizar")
+    check("cambio solo de stock tambien lleva price",
+          "price" in a2["cambios"] and "available_quantity" in a2["cambios"],
+          str(a2["cambios"]))
 
 
 def probar_plan():
@@ -560,6 +681,10 @@ def main():
     probar_alta()
     probar_validacion_warnings()
     probar_alcance_descripcion_ignorados()
+    probar_descripciones_ml()
+    probar_titulos_user_products()
+    probar_sincronizar_descripciones()
+    probar_plan_actualiza_ambos()
     probar_plan()
     probar_reconciliacion()
     probar_titulos_curados()

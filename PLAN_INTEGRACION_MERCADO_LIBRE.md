@@ -670,11 +670,11 @@ sin publicaciones fuera de alcance.
   SKU no tiene copy, se usa el texto genérico); emojis se eliminan.
   El producto de prueba `001309` quedó pausado y en `ignorados` para que no se
   reactive ni vuelva a entrar como alta.
-- **Precio ML (29-10-2026 corregido):** Precio 5 ya incluye ganancia + IVA.
+- **Precio ML (29-10-2026 corregido; envío $10.000 desde el 11-11-2026):** Precio 5 ya incluye ganancia + IVA.
   ML cobra 15% comisión + 5% pasarela = 20% total.
-  Juguetería Taiwan asume envío gratis ($23.000 por envío).
-  Fórmula: **ML = (Precio5 + 23000) / 0.80**, redondeado a $100.
-  Ejemplos: `00711` $6,100 → $36,400; `00723` $6,000 → $36,300; `00742` $14,280 → $46,600.
+  Juguetería Taiwan asume envío gratis ($10.000 por envío; hasta el 11-11-2026 fue $23.000).
+  Fórmula: **ML = (Precio5 + 10000) / 0.80**, redondeado a $100.
+  Ejemplos históricos con envío $23.000: `00711` $6,100 → $36,400; `00723` $6,000 → $36,300; `00742` $14,280 → $46,600.
 - **Primera publicación real (29-10-2026 corregida):** tres productos publicados con fórmula correcta:
   `00711` Piano De Juguete Surtido (`MCO4590889778`, $36,400),
   `00723` Nobody Sausage Magic Dancer (`MCO4590915748`, $36,300, descripción Dropi sin pie),

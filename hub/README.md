@@ -34,6 +34,7 @@ plan completo (fases 2–4: backend de webhooks, OMS, panel unificado).
 | `data/categorias_ml.json` | Mapa curado de palabras → categoría ML y fallback | Sí (sin costos) |
 | `data/marcas_ml.json` | Marcas conocidas por SKU o palabra | Sí (sin costos) |
 | `data/titulos_productos.json` | Títulos curados por SKU (fase A determinista + visión + dueña; lo existente nunca se pisa) | Sí (sin costos) |
+| `data/descripciones_ml.json` | Copys ML por SKU (fase C con visión, comprador final; lo existente nunca se pisa) | Sí (sin costos) |
 | `qa_ml.py` | QA offline del adaptador (precios, atributos, payloads, estado) | Sí |
 | `hub/productos.json` | **El catálogo maestro, SIEMPRE trae costos** | **NUNCA** (gitignored) |
 | `hub/ml_token.enc` | Refresh token de ML cifrado (AES-256-CBC + PBKDF2) | Sí (cifrado) |
@@ -73,6 +74,7 @@ python hub/canal_ml.py --reconciliar    # reconstruye data/canal_ml.json desde M
 python hub/canal_ml.py --sincronizar    # pausas/activaciones/stock/precio
 python hub/canal_ml.py --publicar 5     # crea hasta 5 publicaciones nuevas
 python hub/canal_ml.py --titulos        # aplica titulos curados a lo publicado
+python hub/canal_ml.py --descripciones  # sincroniza descripciones (idempotente, desc_sha)
 python hub/canal_ml.py --sincronizar --titulos --publicar 3   # corrida completa
 ```
 
@@ -108,7 +110,7 @@ python qa_ml.py                              # QA offline, sin red ni costos
 | `ML_PRECIO_REDONDEO` | `100` | Redondeo del precio ML (COP) |
 | `ML_COMISION_PCT` | `15` | Comisión ML (15% en juguetes) |
 | `ML_PASARELA_PCT` | `5` | Pasarela de pago (5%) |
-| `ML_ENVIO_COSTO` | `23000` | Costo envío gratis asumido por vendedor |
+| `ML_ENVIO_COSTO` | `10000` | Costo envío gratis asumido por vendedor |
 | `ML_MARGEN_MINIMO` | `0.25` | Utilidad/costo mínima (después de comisión) para publicar |
 | `ML_STOCK_MINIMO` | `2` | No publicar productos con menos existencias |
 | `ML_STOCK_MAXIMO` | `99` | Techo publicado (no regala el inventario real) |
@@ -133,7 +135,7 @@ publica (misma regla dura de la vitrina).
 
 **Precio ML** = (Precio 5 + `ML_ENVIO_COSTO`) / (1 − `ML_COMISION_PCT` − `ML_PASARELA_PCT`), redondeado.
 Precio 5 ya incluye ganancia + IVA. ML cobra 15% comisión + 5% pasarela = 20% total.
-Juguetería Taiwan asume envío gratis: paga $23.000 por envío.
+Juguetería Taiwan asume envío gratis: paga $10.000 por envío (desde el 11-11-2026; antes $23.000).
 La guardia exige que `precio × (1 − comisión − pasarela) − costo` deje al menos
 `ML_MARGEN_MINIMO` sobre el costo; si no, el producto se salta y queda
 anotado en el plan.
@@ -185,7 +187,26 @@ repetidas suelen ser legítimas (Ula Ula, Taki Taki, Yey Yey, Ugy Ugy):
 nunca colapsarlas automáticamente. El modo `--titulos` del adaptador
 aplica la curación a las publicaciones existentes (`PUT /items` con solo
 `title`) y el cron lo lleva en cada corrida; nunca toca externos ni
-ignorados (esos ya los renombró/escondió la dueña a mano).
+ignorados (esos ya los renombró/escondió la dueña a mano). Las
+publicaciones del flujo User Products se actualizan con `family_name`
+(doc de ML); las legacy con `title`. Si ML rechaza un título
+(p. ej. ítems con ventas, donde queda congelado), el estado guarda
+`titulo_error` con el título deseado y no se reintenta hasta que el
+deseado cambie.
+
+**Descripciones de comprador final (fase C, 11-11-2026)** —
+`gen_descripciones.py --ml` genera copys para ML leyendo la foto real
+(`data/descripciones_ml.json`): el lector es el comprador (regalo, uso
+en familia) y el prompt PROHÍBE lenguaje de reventa (revendedor,
+dropshipper, mayorista, WhatsApp) y de inventar specs. `descripcion_ml()`
+usa, en orden: copy de la fase C → copy de Dropi sin pie ni reventa
+(`sin_enfoque_revendedor`) → fallback estructurado con datos reales del
+hub. El modo `--descripciones` sincroniza TODAS las publicaciones de
+forma idempotente (guarda el sha1 del texto enviado en `desc_sha`; POST
+si el ítem no tenía descripción y PUT si ya la tenía). Corrida completa
+11-11-2026: 729 copys (0 fallos de visión) y 618/679 publicaciones
+actualizadas; 60 quedaron sin poder escribirse porque ML las tiene en
+estado no editable (ver estado del canal abajo).
 
 **User Products** — si `/users/me` trae el tag `user_product_seller`, el alta
 usa `family_name` y omite `title`; sin el tag usa el flujo legacy con `title`.
@@ -262,12 +283,20 @@ también usa solo el access token.
     `data/canal_ml.json` + `hub/ml_token.enc`.
     Si una corrida falla, dispatchar una NUEVA (el re-run usa el commit viejo).
 
-## Estado del canal ML (01-11-2026)
+## Estado del canal ML (11-11-2026)
 
-Campaña de altas de fase 1 **completa** (corridas `--publicar 50` en lote):
-678 publicaciones en `data/canal_ml.json` (664 `active`, 14 `paused`),
-0 elegibles pendientes y 0 `faltantes`. Verificación: `python qa_ml.py`
-(82/82).
+Campaña de altas de fase 1 **completa**: 679 publicaciones en
+`data/canal_ml.json` (660 `active`, 19 `paused`), QA `qa_ml.py` 99/99
+(con las pruebas de la fase C). Descripciones de comprador final
+publicadas: **618 de 679**; 60 quedaron bloqueadas porque ML tiene el
+ítem en estado no editable (`item.price.not_modifiable` +
+"To add a description the item status should be one of [not_yet_active,
+active, paused, payment_required]"): misma causa de raíz que el grupo
+conocido, creció de 10 a ~60 ítems — solo manual en el panel de ML
+(cada corrida lo reintenta en vano hasta liberarlos allá). OJO: un PUT
+que toque precio sin stock ya no viaja: el adaptador envía
+`price` + `available_quantity` SIEMPRE juntos (ML rechaza el PUT de
+precio solo con 400).
 
 - **Altas recién creadas en `paused`** (3 al 01-11: `04557`,
   `2023100269793`, `6603888928066`): esperando moderación de ML; el sync

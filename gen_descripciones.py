@@ -16,8 +16,15 @@ archivo que canal_ml.py usa para el titulo de las altas y el modo
 --titulos; lo que ya exista NUNCA se pisa (la duena corrige y
 gana).
 
+MODO --ml (fase C): descripciones de Mercado Libre orientadas al
+COMPRADOR FINAL (nunca a revendedores ni dropshippers) y las
+guarda en data/descripciones_ml.json. Los candidatos salen del
+hub (las 3 categorias del alcance ML); canal_ml.py los consume
+con prioridad sobre el copy de Dropi y los publica en altas y en
+--descripciones. Lo que ya exista NUNCA se pisa.
+
 Flujo por producto:
-  1. Toma los elegibles del Excel Dropi (los que van a publicarse).
+  1. Toma los elegibles del Excel Dropi (o del hub en modo --ml).
   2. Salta los que ya tienen descripcion en el JSON.
   3. Descarga la foto original de POSGold (fulls[0] del catalogo).
   4. Le pide al modelo de vision el copy (molde de la tienda: gancho
@@ -30,6 +37,7 @@ Uso:
     python gen_descripciones.py --limit 100      # lote mas grande
     python gen_descripciones.py --sku 7020251238901   # un solo producto
     python gen_descripciones.py --titulos        # fase B: titulos con keywords
+    python gen_descripciones.py --ml             # fase C: descripciones de ML
     python gen_descripciones.py --modelo nvidia/nemotron-3.5-super-vl-120b-a12b
     python gen_descripciones.py --pausa 3        # mas lento (limites de la API)
 """
@@ -55,10 +63,24 @@ RUTA_CATALOGO = os.path.join(BASE_DIR, "catalogo.js")
 RUTA_CARGA = os.path.join(BASE_DIR, "DROPI", "carga-masiva-productos-con-variables.xlsx")
 RUTA_JSON = os.path.join(BASE_DIR, "data", "descripciones_dropi.json")
 RUTA_TITULOS = os.path.join(BASE_DIR, "data", "titulos_productos.json")
+RUTA_ML = os.path.join(BASE_DIR, "data", "descripciones_ml.json")
+RUTA_CANAL_ML = os.path.join(BASE_DIR, "data", "canal_ml.json")
+RUTA_HUB = os.path.join(BASE_DIR, "hub", "productos.json")
 API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 MODELO_DEFECTO = "nvidia/nemotron-3.5-super-vl-120b-a12b"
 MAX_TOKENS = 4000
 MIN_CARACTERES, MAX_CARACTERES = 250, 1500
+MIN_ML, MAX_ML = 350, 1500
+CATEGORIAS_ML = {"jugueteria", "juego-de-mesa", "didactico"}
+SSL_CTX = ssl.create_default_context()
+SSL_CTX.check_hostname = False
+SSL_CTX.verify_mode = ssl.CERT_NONE
+
+# palabras prohibidas en el copy de ML: el lector es el comprador
+# final; hablarle de reventa espanta y contamina la publicacion
+PROHIBIDAS_ML = ("revendedor", "revendedores", "revender", "revenda",
+                 "dropshipper", "dropshippers", "dropshipping", "dropship",
+                 "mayorista", "mayoristas", "3106988465")
 SSL_CTX = ssl.create_default_context()
 SSL_CTX.check_hostname = False
 SSL_CTX.verify_mode = ssl.CERT_NONE
@@ -88,6 +110,19 @@ Requisitos:
 - Capitalización natural: primera letra y nombres propios en mayúscula, el resto en minúscula (nada de TODO EN MAYÚSCULAS).
 - Sin emojis, sin símbolos (!, #, ~, *), sin la palabra "juguetería" y sin nombres de tiendas.
 - Responde SOLO con el título."""
+
+PROMPT_ML = """Escribe la descripción de un producto para la publicación de Mercado Libre de una juguetería de Cali, Colombia. El lector es el COMPRADOR FINAL: alguien que busca un juguete para su hijo, un regalo o un momento en familia. NUNCA le hables de revendedores, dropshippers, mayoristas, inventario para negocio ni exhibición en punto de venta.
+
+Producto: {nombre} (categoría: {categoria}). La imagen adjunta es la foto real del producto.
+
+Requisitos:
+- Español de Colombia con tildes, tuteo, tono cálido y cercano.
+- TEXTO PLANO: sin HTML, sin markdown (nada de ** ni #). Usa saltos de línea para separar párrafos y el carácter "•" para las viñetas.
+- Estructura: (1) párrafo gancho con el nombre del producto y para qué lo disfruta quien lo compra; (2) párrafo corto sobre el momento de uso (regalo, cumpleaños, tarde de juegos en familia); (3) línea "Características:" y debajo 4 o 5 viñetas, cada una en su propia línea empezando con "• ".
+- CRÍTICO — no inventes: NO incluyas medidas, pesos, edades recomendadas, número de jugadores, materiales ni piezas SALVO que se vean claramente en la foto o estén escritos en el nombre del producto. Describe lo que ves (colores, formas, presentación, empaque) y el uso del juguete.
+- No menciones tiendas, marcas de la tienda, datos de contacto, WhatsApp, envíos ni garantías: de eso se encarga la publicación.
+- Sin emojis.
+- Entre 450 y 900 caracteres. Responde SOLO con el texto."""
 
 
 def log(msg):
@@ -153,6 +188,47 @@ def leer_excel():
     wb.close()
     if not datos:
         log("ERROR: el Excel Dropi no tiene filas legibles")
+        sys.exit(1)
+    return datos
+
+
+def candidatos_ml():
+    """Candidatos de la fase C: TODO el alcance de ML desde el hub
+    (las 3 categorias, con foto), vivos (vendibles) o ya publicados
+    en el canal. Excluye ignorados y publicaciones externas."""
+    if not os.path.exists(RUTA_HUB):
+        log("ERROR: falta hub/productos.json; corre construir_hub.py")
+        sys.exit(1)
+    with open(RUTA_HUB, encoding="utf-8") as f:
+        hub = json.load(f)
+    canal = {}
+    if os.path.exists(RUTA_CANAL_ML):
+        try:
+            with open(RUTA_CANAL_ML, encoding="utf-8") as f:
+                canal = json.load(f)
+        except Exception:
+            canal = {}
+    ignorados = set(canal.get("ignorados") or [])
+    listings = {s for s, l in (canal.get("listings") or {}).items()
+                if l.get("origen") != "externo"}
+    datos = []
+    for p in hub.get("productos", []):
+        sku = (p.get("sku") or "").strip()
+        if not sku or sku in ignorados:
+            continue
+        if (p.get("categoria_web") or "").lower() not in CATEGORIAS_ML:
+            continue
+        if not (p.get("vendible") or sku in listings):
+            continue
+        if not p.get("fotos"):
+            continue
+        datos.append({"sku": sku,
+                      "nombre": p.get("nombre") or "",
+                      "categoria": p.get("categoria_web") or "",
+                      "stock": int(p.get("stock") or 0),
+                      "foto": p["fotos"][0]})
+    if not datos:
+        log("ERROR: el hub no trae candidatos ML (revisa construir_hub.py)")
         sys.exit(1)
     return datos
 
@@ -285,6 +361,22 @@ def pedido_mejorable(sku, nombre, guardadas, deterministico=None):
     return guardadas[sku] == generica
 
 
+def validar_ml(texto):
+    """Copy ML: largo comodo, viñetas, texto plano y CERO lenguaje de
+    reventa (el lector es el comprador final)."""
+    t = (texto or "").strip()
+    if not (MIN_ML <= len(t) <= MAX_ML):
+        return False
+    if "<" in t or "**" in t:
+        return False
+    if "•" not in t:
+        return False
+    bajo = t.lower()
+    if any(p in bajo for p in PROHIBIDAS_ML):
+        return False
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser(description="Genera copys y titulos con vision")
     ap.add_argument("--limit", type=int, default=20, help="cuantos productos en esta corrida")
@@ -292,26 +384,36 @@ def main():
     ap.add_argument("--titulos", action="store_true",
                     help="fase B: titulos de venta (data/titulos_productos.json) "
                          "en vez de descripciones de Dropi")
+    ap.add_argument("--ml", action="store_true",
+                    help="fase C: descripciones de Mercado Libre para el "
+                         "comprador final (data/descripciones_ml.json)")
     ap.add_argument("--categoria", help="filtrar por categoria del Excel")
     ap.add_argument("--modelo", default=MODELO_DEFECTO)
     ap.add_argument("--pausa", type=float, default=1.0, help="segundos entre llamadas")
     args = ap.parse_args()
+    if args.ml and args.titulos:
+        log("ERROR: elige un solo modo (--ml o --titulos).")
+        sys.exit(1)
+    modo_ml = args.ml
     modo_titulos = args.titulos
-    ruta_salida = RUTA_TITULOS if modo_titulos else RUTA_JSON
-    prompt = PROMPT_TITULO if modo_titulos else PROMPT
+    if modo_ml:
+        ruta_salida, prompt = RUTA_ML, PROMPT_ML
+    elif modo_titulos:
+        ruta_salida, prompt = RUTA_TITULOS, PROMPT_TITULO
+    else:
+        ruta_salida, prompt = RUTA_JSON, PROMPT
 
     llave = leer_llave()
     catalogo = parsear_catalogo()
-    excel = leer_excel()
+    fuente = candidatos_ml() if modo_ml else leer_excel()
     guardadas = cargar_json(ruta_salida)
 
     # En modo --titulos: que entrada vigente es SOLO generica de la
     # fase A (recomputada desde el hub); la vision puede mejorarla.
     deterministicos = {}
     if modo_titulos:
-        ruta_hub = os.path.join(BASE_DIR, "hub", "productos.json")
-        if os.path.exists(ruta_hub):
-            with open(ruta_hub, encoding="utf-8") as f:
+        if os.path.exists(RUTA_HUB):
+            with open(RUTA_HUB, encoding="utf-8") as f:
                 hub_prods = json.load(f).get("productos", [])
             for ph in hub_prods:
                 if ph.get("sku"):
@@ -319,7 +421,7 @@ def main():
                         ph.get("nombre"), ph.get("categoria_web", ""))
 
     pendientes = []
-    for fila in excel:
+    for fila in fuente:
         s = fila["sku"]
         if s in guardadas:
             if not modo_titulos:
@@ -331,8 +433,13 @@ def main():
             continue
         if args.categoria and fila["categoria"].upper() != args.categoria.upper():
             continue
-        p = catalogo.get(s)
-        if not p or not p["foto"]:
+        p = catalogo.get(s) or {}
+        if modo_ml:
+            # el hub trae la foto original de POSGold (absoluta);
+            # catalogo.js solo cubre lo publicado en la vitrina
+            if fila.get("foto"):
+                p = dict(p, foto=fila["foto"], es_full=True, origen="")
+        if not p.get("foto"):
             continue
         pendientes.append((fila, p))
     pendientes.sort(key=lambda x: -x[0]["stock"])
@@ -344,13 +451,15 @@ def main():
         return
 
     lote = pendientes[:args.limit] if not args.sku else pendientes
+    modo_nombre = ("TITULOS (fase B)" if modo_titulos else
+                   "DESCRIPCIONES ML (fase C)" if modo_ml else
+                   "DESCRIPCIONES Dropi")
     log(f"pendientes: {len(pendientes)} | en esta corrida: {len(lote)} "
-        f"| modelo: {args.modelo} | modo: "
-        + ("TITULOS (fase B)" if modo_titulos else "DESCRIPCIONES Dropi"))
+        f"| modelo: {args.modelo} | modo: {modo_nombre}")
 
     exitos, fallos = 0, 0
     for i, (fila, p) in enumerate(lote, 1):
-        url = p["foto"] if p["es_full"] else f"{p['origen']}/{p['foto']}"
+        url = p["foto"] if p.get("es_full") else f"{p.get('origen', '')}/{p['foto']}"
         t0 = time.time()
         try:
             foto = descargar_foto(url, fila["sku"])
@@ -359,6 +468,9 @@ def main():
             if modo_titulos:
                 texto = limpiar_titulo(texto) if texto else ""
                 valido = bool(texto) and validar_titulo(texto)
+            elif modo_ml:
+                texto = limpiar_texto(texto) if texto else ""
+                valido = bool(texto) and validar_ml(texto)
             else:
                 valido = bool(texto) and validar(texto, fila["nombre"])
             if valido:
@@ -387,6 +499,9 @@ def main():
         log("Consume con: python hub/canal_ml.py --titulos "
             "(o dejanlo pasar para el cron; la fase A rellena el resto con "
             "python hub/mejorar_titulo.py --escribir).")
+    elif modo_ml:
+        log("Consume con: python hub/canal_ml.py --descripciones "
+            "(o dejanlo pasar: el cron lo lleva en cada corrida).")
     else:
         log("Ahora corre gen_dropi.py para volcarlos al Excel de carga masiva.")
 

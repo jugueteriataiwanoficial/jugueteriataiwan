@@ -32,7 +32,7 @@ Variables de .env (todas opcionales salvo las credenciales):
   ML_PRECIO_REDONDEO=100
   ML_COMISION_PCT=15                comision ML (15% en juguetes)
   ML_PASARELA_PCT=5                 pasarela de pago (5%)
-  ML_ENVIO_COSTO=23000              envio gratis asumido por el vendedor
+  ML_ENVIO_COSTO=10000              envio gratis asumido por el vendedor
   ML_MARGEN_MINIMO=0.25             utilidad/costo minima para publicar
   ML_STOCK_MINIMO=2                 no publicar con menos existencias
   ML_STOCK_MAXIMO=99                techo publicado (no regala el inventario)
@@ -58,6 +58,7 @@ SEGURIDAD Y TOKENS:
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -80,6 +81,7 @@ ESTADO_PATH = os.path.join(sp.DIR_DATA, "canal_ml.json")
 CATEGORIAS_PATH = os.path.join(sp.DIR_DATA, "categorias_ml.json")
 MARCAS_PATH = os.path.join(sp.DIR_DATA, "marcas_ml.json")
 DESCRIPCIONES_PATH = os.path.join(sp.DIR_DATA, "descripciones_dropi.json")
+DESCRIPCIONES_ML_PATH = os.path.join(sp.DIR_DATA, "descripciones_ml.json")
 TITULOS_PATH = mejorar_titulo.TITULOS_PATH
 DIR_REPORTES = sp.DIR_REPORTES
 API = "https://api.mercadolibre.com"
@@ -351,13 +353,13 @@ def precio_ml(p, env):
     """Precio ML = (Precio5 + envio) / (1 - comision - pasarela), redondeado.
     Precio5 ya incluye ganancia + IVA.
     ML cobra 15% comision + 5% pasarela = 20% total.
-    Jugueteria Taiwan asume envio gratis: paga $23.000 por envio."""
+    Jugueteria Taiwan asume envio gratis: paga $10000 por envio."""
     precio5 = float(p.get("precio5") or 0)
     if precio5 <= 0:
         return 0
     comision = float(env.get("ML_COMISION_PCT", "15")) / 100.0
     pasarela = float(env.get("ML_PASARELA_PCT", "5")) / 100.0
-    envio = float(env.get("ML_ENVIO_COSTO", "23000"))
+    envio = float(env.get("ML_ENVIO_COSTO", "10000"))
     divisor = 1 - comision - pasarela
     if divisor <= 0:
         return 0
@@ -410,10 +412,12 @@ def titulo_final(p, env, curados=None):
 
 
 def tareas_titulo(estado, hub, env, curados=None):
-    """Modo --titulos (purico, testeable offline): toda publicacion
+    """Modo --titulos (puro, testeable offline): toda publicacion
     del catalogo cuya curacion difiere del titulo publicado en ML.
     Nunca toca externos ni ignorados (eso seria restaurar lo que la
-    duena escondio/renombro a mano)."""
+    duena escondio/renombro a mano). Los SKUs que ML rechazo para el
+    MISMO titulo deseado (p. ej. items con ventas: el titulo queda
+    congelado) se saltan hasta que el deseado cambie."""
     if curados is None:
         curados = mejorar_titulo.cargar_titulos()
     ignorados = set(estado.get("ignorados") or [])
@@ -431,10 +435,24 @@ def tareas_titulo(estado, hub, env, curados=None):
             " ".join((curados.get(sku) or "").split()), maximo)
         actual = " ".join((l.get("titulo") or "").split()).lower()
         if actual and deseado.lower() != actual:
+            error = l.get("titulo_error") or {}
+            if error.get("deseado") == deseado:
+                continue  # ML ya lo rechazo para este mismo titulo
             tareas.append({"sku": sku, "listing_id": l["listing_id"],
                            "titulo_actual": l.get("titulo"),
                            "titulo": deseado})
     return tareas
+
+
+def payload_titulo_para(l, titulo):
+    """Payload correcto para cambiar el titulo: las publicaciones del
+    flujo User Products (user_product_id/family_name presentes) se
+    actualizan con family_name (la doc de ML: 'Es posible actualizar
+    el family_name? Si'); las legacy usan title. En ambos casos ML
+    solo acepta el cambio si el item no tiene ventas."""
+    if l.get("user_product_id") or l.get("family_name"):
+        return {"family_name": titulo}
+    return {"title": titulo}
 
 
 def completar_titulo_ml(sesion, est, cid, titulo, brand):
@@ -467,6 +485,19 @@ def cargar_descripciones_ml():
     return _DESCRIPCIONES_CACHE
 
 
+_DESCRIPCIONES_ML_CACHE = None
+
+
+def cargar_descripciones_ml_especificas():
+    """Copys de ML (fase C con vision, data/descripciones_ml.json):
+    escritos para el COMPRADOR FINAL. Manda sobre el copy de Dropi."""
+    global _DESCRIPCIONES_ML_CACHE
+    if _DESCRIPCIONES_ML_CACHE is None:
+        data = _leer_json(DESCRIPCIONES_ML_PATH, {})
+        _DESCRIPCIONES_ML_CACHE = data if isinstance(data, dict) else {}
+    return _DESCRIPCIONES_ML_CACHE
+
+
 def sin_pie_dropi(texto):
     """Quita el pie de la plantilla Dropi y su WhatsApp; elimina emojis."""
     t = str(texto or "")
@@ -483,15 +514,68 @@ def sin_pie_dropi(texto):
     return t
 
 
-def descripcion_ml(p, titulo, base=""):
-    texto = sin_pie_dropi(base)
+# Palabras del enfoque DROPSHIPPING (la copy de Dropi habla a
+# revendedores); en ML el lector es el comprador final y esas
+# frases espantan. Se quitan lineas enteras.
+PALABRAS_REVENDEDOR = ("revendedor", "revendedores", "revender",
+                       "revenda", "dropshipper", "dropshippers",
+                       "dropshipping", "dropship", "mayorista",
+                       "mayoristas", "punto de venta", "tu tienda",
+                       "tu negocio", "para exhibir en")
+
+
+def sin_enfoque_revendedor(texto):
+    """Quita las lineas con lenguaje de reventa/mayorista. Si el texto
+    queda vacio o sin sustancia devuelve '' (el llamador usa otra
+    fuente). Los copys de la fase C ya nacen limpios; esto es la
+    guarda para reutilizar el copy de Dropi en ML."""
+    lineas = [l for l in str(texto or "").splitlines()
+              if not any(p in l.lower() for p in PALABRAS_REVENDEDOR)]
+    t = re.sub(r"\n{3,}", "\n\n", "\n".join(lineas)).strip()
+    if not t:
+        return ""
+    # sin sustancia: solo el titulo o una linea corta no alcanza
+    cuerpo = [l for l in t.splitlines() if l.strip()]
+    if len(cuerpo) <= 1 or len(t) < 120:
+        return ""
+    return t
+
+
+def _descripcion_fallback(p, titulo):
+    """Descripcion estructurada con SOLO datos reales del hub (nada
+    inventado: sin medidas, edades ni materiales que no sepamos)."""
+    sku = p.get("sku") or ""
+    brand, _modelo = marca_modelo(p)
+    cats = {"jugueteria": "juguete", "juego-de-mesa": "juego de mesa",
+            "didactico": "material did\u00e1ctico"}
+    cat = cats.get((p.get("categoria_web") or "").lower(), "producto")
+    base = titulo.strip() or sku
+    texto = (f"{base}.\n\n"
+             f"Producto nuevo, original y sellado. Un {cat} ideal para "
+             f"regalar y para compartir en familia.\n\n"
+             f"Caracter\u00edsticas:\n"
+             f"\u2022 Producto nuevo en su empaque original.\n"
+             f"\u2022 Marca: {brand}.\n"
+             f"\u2022 Referencia: {sku}.\n"
+             f"\u2022 Categor\u00eda: {cat.capitalize()}.\n\n"
+             f"Compra con confianza: somos Jugueter\u00eda Taiwan, jugueter\u00eda "
+             f"f\u00edsica en Cali, Colombia. Despachamos a todo el pa\u00eds y "
+             f"respondemos tus preguntas por el chat de Mercado Libre.")
+    return "".join(c for c in texto if ord(c) <= 0xFFFF)
+
+
+def descripcion_ml(p, titulo, texto_ml="", texto_dropi=""):
+    """Descripcion para ML, en orden de calidad:
+    1. copy propio de ML (fase C con vision, comprador final),
+    2. copy de campana de Dropi SIN el pie y SIN lenguaje de reventa,
+    3. fallback estructurado con datos reales del hub."""
+    texto = sin_enfoque_revendedor(texto_ml)
     if texto:
         return texto
-    sku = p.get("sku") or ""
-    return (f"{titulo}.\n"
-            f"Producto nuevo, original y sellado.\n"
-            f"Referencia: {sku}.\n"
-            f"Jugueteria Taiwan - Cali, Colombia. Despachos a todo el pais.")
+    texto = sin_enfoque_revendedor(sin_pie_dropi(texto_dropi))
+    if texto:
+        return texto
+    return _descripcion_fallback(p, titulo)
 
 
 # ------------------------------------------------------------------
@@ -815,9 +899,13 @@ def construir_plan(hub, estado, env, limite_altas):
         deseo_precio = precio_ml(p, env)
         deseo_stock = min(int(p["stock"]), stock_max)
         cambios = {}
-        if l.get("precio") != deseo_precio:
+        # precio y stock SIEMPRE juntos: desde el 18-03-2026 ML rechaza
+        # con 400 un PUT que toca solo price (automatizacion de precios)
+        # e ignora el price en PUTs mixtos con warning. Enviar el campo
+        # que no cambio es un no-op inofensivo (mismo valor vigente).
+        if l.get("precio") != deseo_precio or \
+                l.get("stock_publicado") != deseo_stock:
             cambios["price"] = deseo_precio
-        if l.get("stock_publicado") != deseo_stock:
             cambios["available_quantity"] = deseo_stock
         if cambios:
             acciones.append({"tipo": "actualizar", "sku": sku,
@@ -1089,9 +1177,11 @@ def crear_publicacion(sesion, est, env, alta):
         return False, {"error": "ML no devolvio id del item", "detalle": data}
     desc_error = None
     if lid:
-        base_desc = cargar_descripciones_ml().get(sku, "")
+        base_ml = cargar_descripciones_ml_especificas().get(sku, "")
+        base_dropi = cargar_descripciones_ml().get(sku, "")
+        texto = descripcion_ml(p, titulo, base_ml, base_dropi)
         dcod, ddata = sesion.post(f"/items/{lid}/description",
-                                  {"plain_text": descripcion_ml(p, titulo, base_desc)})
+                                  {"plain_text": texto})
         if dcod not in (200, 201):
             desc_error = {"http": dcod, "detalle": ddata}
     est["listings"][sku] = {
@@ -1114,27 +1204,47 @@ def crear_publicacion(sesion, est, env, alta):
     return True, data
 
 
-def reintentar_descripciones(sesion, est, hub):
-    """Reenvia descripciones que fallaron en la alta: POST /items/{id}/
-    description; si el item ya tiene una (400 item.description.invalid
-    'use PUT instead'), la corrige con PUT."""
+def _sha_desc(texto):
+    return hashlib.sha1((texto or "").encode("utf-8")).hexdigest()[:12]
+
+
+def sincronizar_descripciones(sesion, est, hub, env):
+    """Lleva la descripcion de TODAS las publicaciones del catalogo al
+    texto deseado (descripcion_ml): copys ML de la fase C, copy Dropi
+    sin reventa o fallback estructurado. Idempotente: guarda el sha1
+    del texto enviado (desc_sha) y se salta lo que ya coincide.
+    POST si el item no tenia descripcion (falla la alta) y PUT si ya
+    tiene. Nunca toca externos ni ignorados."""
     prod = {p["sku"]: p for p in hub["productos"] if p.get("sku")}
-    pendientes = sorted(sku for sku, l in est["listings"].items()
-                        if l.get("descripcion_error"))
-    log(f"\n[DESC] {len(pendientes)} descripciones por corregir...")
+    copys_ml = cargar_descripciones_ml_especificas()
+    copys_dropi = cargar_descripciones_ml()
+    ignorados = set(est.get("ignorados") or [])
+    pendientes = []
+    for sku, l in est["listings"].items():
+        if l.get("origen") == "externo" or sku in ignorados:
+            continue
+        texto = descripcion_ml(prod.get(sku, {}), l.get("titulo") or "",
+                               copys_ml.get(sku, ""), copys_dropi.get(sku, ""))
+        if l.get("desc_sha") == _sha_desc(texto) and \
+                not l.get("descripcion_error"):
+            continue
+        pendientes.append((sku, texto))
+    log(f"\n[DESC] {len(pendientes)} descripciones por actualizar...")
     ok = fallos = 0
-    for sku in pendientes:
+    for sku, texto in pendientes:
         l = est["listings"][sku]
-        texto = descripcion_ml(prod.get(sku), l.get("titulo") or "",
-                               cargar_descripciones_ml().get(sku, ""))
         ruta = f"/items/{l['listing_id']}/description"
-        codigo, data = sesion.post(ruta, {"plain_text": texto})
-        if codigo not in (200, 201) and "already has a description" in \
-                (data.get("message") if isinstance(data, dict) else ""):
-            codigo, data = sesion.put(ruta, {"plain_text": texto})
+        codigo, data = sesion.put(ruta, {"plain_text": texto})
+        if codigo not in (200, 201) and isinstance(data, dict) and any(
+                x in str(data.get("message", "")).lower()
+                for x in ("no description", "has no description",
+                          "not found", "item.description.not_found")):
+            codigo, data = sesion.post(ruta, {"plain_text": texto})
         if codigo in (200, 201):
             ok += 1
+            l["desc_sha"] = _sha_desc(texto)
             l.pop("descripcion_error", None)
+            l["actualizado"] = dt.datetime.now().isoformat(timespec="seconds")
             log(f"  desc OK   {sku}")
         else:
             fallos += 1
@@ -1166,7 +1276,8 @@ def cmd_autorizar(env):
     log("   ?code=XXXX. Pega aqui ese valor (el code o la URL completa).")
     dato = input("code o URL: ").strip()
     m = re.search(r"code=([^&\s]+)", dato)
-    if not m:
+    code = (m.group(1) if m else dato).strip()
+    if not code:
         log("ERROR: no veo ningun code en lo que pegaste.")
         sys.exit(1)
     sec = env.get("ML_CLIENT_SECRET")
@@ -1177,7 +1288,7 @@ def cmd_autorizar(env):
         "grant_type": "authorization_code",
         "client_id": cid,
         "client_secret": sec,
-        "code": m.group(1),
+        "code": code,
         "redirect_uri": redirect,
     })
     codigo, texto = sp.http_texto(API + "/oauth/token", metodo="POST",
@@ -1264,7 +1375,9 @@ def main():
     ap.add_argument("--reconciliar", action="store_true",
                     help="reconstruye data/canal_ml.json desde ML")
     ap.add_argument("--descripciones", action="store_true",
-                    help="reenvia las descripciones que fallaron en la alta")
+                    help="sincroniza las descripciones de TODAS las "
+                         "publicaciones con el texto deseado (copys ML, "
+                         "Dropi sin reventa o fallback; idempotente)")
     ap.add_argument("--titulos", action="store_true",
                     help="actualiza titulos de las publicaciones existentes "
                          "con data/titulos_productos.json (fase A de curacion)")
@@ -1353,26 +1466,40 @@ def main():
             time.sleep(0.4)
 
     if args.descripciones:
-        reintentar_descripciones(sesion, estado, hub)
+        sincronizar_descripciones(sesion, estado, hub, env)
 
     if args.titulos:
         log(f"\n[TIT] {len(titulos)} titulos a actualizar "
-            "(data/titulos_productos.json manda)...")
+            "(data/titulos_productos.json manda; User Products via "
+            "family_name)...")
         for t in titulos:
+            l = estado["listings"].setdefault(t["sku"], {})
             try:
                 codigo, data = sesion.put(
-                    f"/items/{t['listing_id']}", {"title": t["titulo"]})
+                    f"/items/{t['listing_id']}",
+                    payload_titulo_para(l, t["titulo"]))
             except Exception as e:
                 codigo, data = 0, {"error": str(e)[:200]}
-            l = estado["listings"].setdefault(t["sku"], {})
             if codigo in (200, 201):
                 ok += 1
                 l["titulo"] = t["titulo"]
+                if l.get("family_name") is not None or \
+                        l.get("user_product_id"):
+                    l["family_name"] = t["titulo"]
+                l.pop("titulo_error", None)
                 l["actualizado"] = dt.datetime.now().isoformat(timespec="seconds")
                 log(f"  titulo OK   {t['sku']}  {t['titulo'][:44]}")
             else:
                 fallos += 1
                 log(f"  titulo X    {t['sku']}: {str(data)[:160]}")
+                if codigo >= 400:
+                    # ML congela el titulo de items con ventas: se marca
+                    # para no reintentar el mismo titulo en cada corrida
+                    l["titulo_error"] = {"deseado": t["titulo"],
+                                         "http": codigo,
+                                         "detalle": str(data)[:200],
+                                         "fecha": dt.datetime.now().isoformat(
+                                             timespec="seconds")}
             guardar_estado(estado)
             time.sleep(0.4)
 

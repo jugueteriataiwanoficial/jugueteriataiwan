@@ -141,8 +141,8 @@ es rechazado, el cron movió el remoto: `git pull --rebase origin main` y de nue
   costos unidos por `Productoid`; es **gitignored, NUNCA se commitea ni se
   imprimen costos a consola**. `hub/canal_ml.py` lee ese hub y gestiona el
   canal ML: altas, pausas/activaciones, stock y precio (Precio 5 ya incluye ganancia + IVA).
-  ML cobra 15% comisión + 5% pasarela = 20% total; Juguetería Taiwan asume envío gratis ($23.000).
-  Fórmula: **ML = (Precio 5 + 23000) / 0.80**, redondeado a $100.
+  ML cobra 15% comisión + 5% pasarela = 20% total; Juguetería Taiwan asume envío gratis ($10.000 desde el 11-11-2026; antes $23.000).
+  Fórmula: **ML = (Precio 5 + 10000) / 0.80**, redondeado a $100.
   Guardia de rentabilidad descuenta comisión + pasarela (20%); sin costo conocido no publica). El estado del canal
   (SKU→listing, sin costos) vive en `data/canal_ml.json` (generado, se
   commitea). El refresh token de ML **rota en cada uso**: se persiste cifrado
