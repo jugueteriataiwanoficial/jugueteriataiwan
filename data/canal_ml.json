@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-11-28T07:48:28",
+ "actualizado": "2026-11-28T20:03:09",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -1257,14 +1257,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332777715-caja-juego-de-mesa-scrabble-_JM",
    "estado": "active",
    "precio": 66800,
-   "stock_publicado": 66,
+   "stock_publicado": 64,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "01491",
    "user_product_id": "MCOU5744864458",
    "family_name": "Caja Juego De Mesa Scrabble",
    "origen": "catalogo",
    "creado": "2026-10-29T15:22:18",
-   "actualizado": "2026-11-26T21:28:56"
+   "actualizado": "2026-11-28T19:58:42"
   },
   "01520": {
    "listing_id": "MCO2332777727",
@@ -2949,14 +2949,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591124488-ajedrez-tubo-_JM",
    "estado": "active",
    "precio": 89500,
-   "stock_publicado": 9,
+   "stock_publicado": 7,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "04353",
    "user_product_id": "MCOU5745456390",
    "family_name": "Ajedrez Tubo",
    "origen": "catalogo",
    "creado": "2026-10-29T17:08:02",
-   "actualizado": "2026-10-29T17:21:39"
+   "actualizado": "2026-11-28T19:58:49"
   },
   "04354": {
    "listing_id": "MCO4591112472",
@@ -3746,7 +3746,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591152176-carro-deportivo-x5-und-_JM",
    "estado": "active",
    "precio": 51100,
-   "stock_publicado": 63,
+   "stock_publicado": 65,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "04950",
    "user_product_id": "MCOU5745531774",
@@ -3773,7 +3773,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-11-27T21:15:15"
+   "actualizado": "2026-11-28T19:58:49"
   },
   "05011": {
    "listing_id": "MCO4591126852",
@@ -4571,14 +4571,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116250-carrito-de-mercado-plastico-gnd-bolsa-_JM",
    "estado": "active",
    "precio": 118000,
-   "stock_publicado": 21,
+   "stock_publicado": 23,
    "categoria_ml": "MCO432837",
    "seller_custom_field": "2026888801049",
    "user_product_id": "MCOU5745586226",
    "family_name": "Carrito De Mercado Plastico Gnd Bolsa",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:02",
-   "actualizado": "2026-11-18T20:28:52"
+   "actualizado": "2026-11-28T19:58:53"
   },
   "2026888801155": {
    "listing_id": "MCO4591128376",
@@ -4601,14 +4601,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591153698-carro-moderno-moder-car-_JM",
    "estado": "active",
    "precio": 88300,
-   "stock_publicado": 67,
+   "stock_publicado": 66,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888802220",
    "user_product_id": "MCOU5745586400",
    "family_name": "Carro Moderno Moder Car",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:13",
-   "actualizado": "2026-11-27T21:15:19"
+   "actualizado": "2026-11-28T19:58:53"
   },
   "2026888804132": {
    "listing_id": "MCO4591128418",
@@ -4676,14 +4676,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116394-muneca-pila-luz-sonido-cj-alice-princess-_JM",
    "estado": "active",
    "precio": 76400,
-   "stock_publicado": 42,
+   "stock_publicado": 44,
    "categoria_ml": "MCO176611",
    "seller_custom_field": "2026888806587",
    "user_product_id": "MCOU5745588728",
    "family_name": "Muñeca Pila Luz Sonido Cj Alice Princess",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:51",
-   "actualizado": "2026-11-24T22:24:24"
+   "actualizado": "2026-11-28T19:58:54"
   },
   "2026888806655": {
    "listing_id": "MCO4591140962",
@@ -4706,14 +4706,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116418-carro-robot-transformable-2-colores-_JM",
    "estado": "active",
    "precio": 91200,
-   "stock_publicado": 19,
+   "stock_publicado": 18,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888807539",
    "user_product_id": "MCOU5745592246",
    "family_name": "Carro Robot Transformable 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:37:02",
-   "actualizado": "2026-11-23T23:52:04"
+   "actualizado": "2026-11-28T19:58:55"
   },
   "2026888807768": {
    "listing_id": "MCO4591153914",
@@ -4796,14 +4796,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116978-cafetera-vapor-luz-y-sonido-_JM",
    "estado": "active",
    "precio": 78800,
-   "stock_publicado": 48,
+   "stock_publicado": 50,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "2422800823852",
    "user_product_id": "MCOU5695975823",
    "family_name": "Cafetera Vapor Luz Y Sonido",
    "origen": "catalogo",
    "creado": "2026-10-29T17:40:01",
-   "actualizado": "2026-11-13T19:39:24"
+   "actualizado": "2026-11-28T19:58:55"
   },
   "2422800825955": {
    "listing_id": "MCO4591154408",
@@ -5296,14 +5296,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591129610-mascota-perro-con-guacal-_JM",
    "estado": "active",
    "precio": 82000,
-   "stock_publicado": 59,
+   "stock_publicado": 61,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888899175",
    "user_product_id": "MCOU5745603722",
    "family_name": "Mascota Perro Con Guacal",
    "origen": "catalogo",
    "creado": "2026-10-29T17:43:15",
-   "actualizado": "2026-11-13T19:39:25"
+   "actualizado": "2026-11-28T19:58:56"
   },
   "6603888900062": {
    "listing_id": "MCO4591142080",
@@ -5326,14 +5326,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591154888-pista-neon-con-carro-caja-_JM",
    "estado": "active",
    "precio": 119900,
-   "stock_publicado": 5,
+   "stock_publicado": 4,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888900741",
    "user_product_id": "MCOU5695988941",
    "family_name": "Pista Neon Con Carro Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T17:43:23",
-   "actualizado": "2026-11-26T21:29:08"
+   "actualizado": "2026-11-28T19:58:57"
   },
   "6603888901731": {
    "listing_id": "MCO4591117458",
@@ -5941,14 +5941,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155406-maquina-de-trenza-infantil-_JM",
    "estado": "active",
    "precio": 95700,
-   "stock_publicado": 14,
+   "stock_publicado": 16,
    "categoria_ml": "MCO429209",
    "seller_custom_field": "6603888923917",
    "user_product_id": "MCOU5696008335",
    "family_name": "Maquina De Trenza Infantil",
    "origen": "catalogo",
    "creado": "2026-10-29T17:47:52",
-   "actualizado": "2026-11-24T22:24:29"
+   "actualizado": "2026-11-28T19:58:59"
   },
   "6603888924457": {
    "listing_id": "MCO4591142686",
@@ -6166,14 +6166,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130510-set-de-plastilina-con-accesorios-_JM",
    "estado": "active",
    "precio": 52600,
-   "stock_publicado": 62,
+   "stock_publicado": 64,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888926055",
    "user_product_id": "MCOU5696022591",
    "family_name": "Set De Plastilina Con Accesorios",
    "origen": "catalogo",
    "creado": "2026-10-29T17:51:49",
-   "actualizado": "2026-11-13T19:39:28"
+   "actualizado": "2026-11-28T19:59:00"
   },
   "6603888926109": {
    "listing_id": "MCO4591155750",
@@ -6286,14 +6286,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130592-carro-super-heroe-control-remoto-pilas-2-colores-_JM",
    "estado": "active",
    "precio": 88300,
-   "stock_publicado": 26,
+   "stock_publicado": 25,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888927083",
    "user_product_id": "MCOU5696021705",
    "family_name": "Carro Super Heroe Control Remoto (pilas) 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:16",
-   "actualizado": "2026-11-27T21:15:35"
+   "actualizado": "2026-11-28T19:59:01"
   },
   "6603888927472": {
    "listing_id": "MCO4591118350",
@@ -6346,7 +6346,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118398-carro-control-remoto-pilas-2-colores-_JM",
    "estado": "active",
    "precio": 76400,
-   "stock_publicado": 84,
+   "stock_publicado": 81,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888928196",
    "user_product_id": "MCOU5696023239",
@@ -6373,7 +6373,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-11-24T22:24:35"
+   "actualizado": "2026-11-28T19:59:03"
   },
   "6603888928332": {
    "listing_id": "MCO4591130670",
@@ -6671,14 +6671,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118662-mesa-con-bloques-de-construccion-x-108-pcs-con-silla-_JM",
    "estado": "active",
    "precio": 155200,
-   "stock_publicado": 30,
+   "stock_publicado": 29,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "6603888929278",
    "user_product_id": "MCOU5696040555",
    "family_name": "Mesa Con Bloques De Construccion X 108 Pcs Con Silla",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:19",
-   "actualizado": "2026-11-26T08:13:08"
+   "actualizado": "2026-11-28T19:59:04"
   },
   "6603888929407": {
    "listing_id": "MCO4591130964",
@@ -6686,14 +6686,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130964-carro-lanza-bolas-hidrogel-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 162600,
-   "stock_publicado": 10,
+   "stock_publicado": 8,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929407",
    "user_product_id": "MCOU5745657660",
    "family_name": "Carro Lanza Bolas Hidrogel Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:23",
-   "actualizado": "2026-11-27T21:15:41"
+   "actualizado": "2026-11-28T19:59:05"
   },
   "6603888929551": {
    "listing_id": "MCO4591130976",
@@ -6701,7 +6701,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130976-carro-control-remoto-pilas-_JM",
    "estado": "active",
    "precio": 73400,
-   "stock_publicado": 67,
+   "stock_publicado": 62,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929551",
    "user_product_id": "MCOU5696040631",
@@ -6728,7 +6728,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-11-26T21:29:18"
+   "actualizado": "2026-11-28T19:59:05"
   },
   "6603888929575": {
    "listing_id": "MCO4591143438",
@@ -6736,14 +6736,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591143438-carro-infantil-luz-y-sonido-3-colores-_JM",
    "estado": "active",
    "precio": 65900,
-   "stock_publicado": 7,
+   "stock_publicado": 6,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929575",
    "user_product_id": "MCOU5696040665",
    "family_name": "Carro Infantil Luz Y Sonido 3 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:28",
-   "actualizado": "2026-11-28T07:44:28"
+   "actualizado": "2026-11-28T19:59:06"
   },
   "6603888929841": {
    "listing_id": "MCO4591156126",
@@ -6751,14 +6751,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156126-tortuga-infantil-luz-y-sonido-pilas--_JM",
    "estado": "active",
    "precio": 67400,
-   "stock_publicado": 64,
+   "stock_publicado": 66,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888929841",
    "user_product_id": "MCOU5745659622",
    "family_name": "Tortuga Infantil Luz Y Sonido (pilas )",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:31",
-   "actualizado": "2026-11-27T21:15:42"
+   "actualizado": "2026-11-28T19:59:07"
   },
   "6603888929940": {
    "listing_id": "MCO4591143446",
@@ -6876,14 +6876,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131022-volqueta-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 177500,
-   "stock_publicado": 54,
+   "stock_publicado": 53,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888930281",
    "user_product_id": "MCOU5745661774",
    "family_name": "Volqueta Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:53",
-   "actualizado": "2026-11-27T21:15:44"
+   "actualizado": "2026-11-28T19:59:08"
   },
   "6603888930298": {
    "listing_id": "MCO4591118706",
@@ -6906,14 +6906,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131026-telefono-didactico-leon-pila-_JM",
    "estado": "active",
    "precio": 51100,
-   "stock_publicado": 50,
+   "stock_publicado": 52,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "6603888930342",
    "user_product_id": "MCOU5696046011",
    "family_name": "Telefono Didactico Leon (pila)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:58",
-   "actualizado": "2026-11-27T21:15:45"
+   "actualizado": "2026-11-28T19:59:09"
   },
   "6603888930410": {
    "listing_id": "MCO4591156156",
@@ -6936,14 +6936,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131030-set-tienda-con-caja-registradora-y-accesorios-_JM",
    "estado": "active",
    "precio": 73400,
-   "stock_publicado": 6,
+   "stock_publicado": 5,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888930458",
    "user_product_id": "MCOU5696046113",
    "family_name": "Set Tienda Con Caja Registradora Y Accesorios",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:03",
-   "actualizado": "2026-11-27T21:15:47"
+   "actualizado": "2026-11-28T19:59:10"
   },
   "6603888930465": {
    "listing_id": "MCO4591156166",
@@ -7146,14 +7146,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131078-bolsa-conejo-musical-y-luces-surtido-_JM",
    "estado": "active",
    "precio": 44000,
-   "stock_publicado": 10,
+   "stock_publicado": 6,
    "categoria_ml": "MCO189402",
    "seller_custom_field": "6854000166082",
    "user_product_id": "MCOU5696048505",
    "family_name": "Bolsa Conejo Musical Y Luces Surtido",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:51",
-   "actualizado": "2026-11-25T21:40:04"
+   "actualizado": "2026-11-28T19:59:12"
   },
   "6900000220009": {
    "listing_id": "MCO4591118764",
@@ -7456,14 +7456,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591143714-carrito-de-helados-con-accesorios-_JM",
    "estado": "active",
    "precio": 80800,
-   "stock_publicado": 40,
+   "stock_publicado": 42,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6921202506029",
    "user_product_id": "MCOU5745675628",
    "family_name": "Carrito De Helados Con Accesorios",
    "origen": "catalogo",
    "creado": "2026-10-29T17:59:17",
-   "actualizado": "2026-11-23T23:52:30"
+   "actualizado": "2026-11-28T19:59:14"
   },
   "6921527120474": {
    "listing_id": "MCO4591156420",
@@ -7501,14 +7501,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591143726-basta-grande-caja-2626cm-_JM",
    "estado": "active",
    "precio": 65900,
-   "stock_publicado": 99,
+   "stock_publicado": 98,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6924072201230",
    "user_product_id": "MCOU5745676598",
    "family_name": "Basta Grande Caja 26*26cm",
    "origen": "catalogo",
    "creado": "2026-10-29T17:59:27",
-   "actualizado": "2026-10-29T18:02:04"
+   "actualizado": "2026-11-28T19:59:15"
   },
   "6924124123251": {
    "listing_id": "MCO4591131262",
@@ -7531,14 +7531,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118928-caja-carro-monster-x4-_JM",
    "estado": "active",
    "precio": 104800,
-   "stock_publicado": 26,
+   "stock_publicado": 28,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6924171511742",
    "user_product_id": "MCOU5745675798",
    "family_name": "Caja Carro Monster X4",
    "origen": "catalogo",
    "creado": "2026-10-29T17:59:31",
-   "actualizado": "2026-11-23T23:52:30"
+   "actualizado": "2026-11-28T19:59:15"
   },
   "6924405508944": {
    "listing_id": "MCO4591156452",
@@ -8811,14 +8811,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591144440-pop-it-electronico-con-bomba-_JM",
    "estado": "active",
    "precio": 77400,
-   "stock_publicado": 39,
+   "stock_publicado": 41,
    "categoria_ml": "MCO432992",
    "seller_custom_field": "7702202400802",
    "user_product_id": "MCOU5696093273",
    "family_name": "Pop It Electronico Con Bomba",
    "origen": "catalogo",
    "creado": "2026-10-29T18:07:25",
-   "actualizado": "2026-11-13T19:39:38"
+   "actualizado": "2026-11-28T19:59:16"
   },
   "7702202416360": {
    "listing_id": "MCO4591132030",
@@ -9081,14 +9081,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591119664-set-maquillaje-maleta-caja-201614cm-_JM",
    "estado": "active",
    "precio": 135000,
-   "stock_publicado": 56,
+   "stock_publicado": 57,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "7702202571403",
    "user_product_id": "MCOU5696095867",
    "family_name": "Set Maquillaje Maleta Caja 20*16*14cm",
    "origen": "catalogo",
    "creado": "2026-10-29T18:08:18",
-   "actualizado": "2026-11-18T20:29:04"
+   "actualizado": "2026-11-28T19:59:17"
   },
   "7702202584083": {
    "listing_id": "MCO4591144506",
@@ -9156,14 +9156,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591157238-morral-bloques-didacticos-_JM",
    "estado": "active",
    "precio": 74400,
-   "stock_publicado": 28,
+   "stock_publicado": 24,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "7702202631732",
    "user_product_id": "MCOU5745722056",
    "family_name": "Morral Bloques Didacticos",
    "origen": "catalogo",
    "creado": "2026-10-29T18:08:32",
-   "actualizado": "2026-10-29T18:10:15"
+   "actualizado": "2026-11-28T19:59:17"
   },
   "7702202664105": {
    "listing_id": "MCO4591157382",
@@ -10586,14 +10586,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332947083-juego-gestos-con-timbre-caja-metalica-_JM",
    "estado": "active",
    "precio": 82000,
-   "stock_publicado": 75,
+   "stock_publicado": 76,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "MIC-7153",
    "user_product_id": "MCOU5745922464",
    "family_name": "Juego Gestos Con Timbre Caja Metalica",
    "origen": "catalogo",
    "creado": "2026-10-29T18:59:12",
-   "actualizado": "2026-11-25T21:40:17"
+   "actualizado": "2026-11-28T19:59:19"
   },
   "MIC-7495": {
    "listing_id": "MCO2332985153",
@@ -10811,7 +10811,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332987591-caja-juguete-princesa-elsa-fashion-girl-3d-light-_JM",
    "estado": "active",
    "precio": 74400,
-   "stock_publicado": 49,
+   "stock_publicado": 51,
    "categoria_ml": "MCO413461",
    "seller_custom_field": "2019030602328",
    "user_product_id": "MCOU5746024258",
@@ -10838,7 +10838,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-11-24T22:24:21"
+   "actualizado": "2026-11-28T19:58:50"
   },
   "2023100269793": {
    "listing_id": "MCO2332949525",
