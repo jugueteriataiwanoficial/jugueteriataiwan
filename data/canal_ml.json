@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-11-29T07:26:14",
+ "actualizado": "2026-11-29T20:32:52",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -958,7 +958,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332803027-ajedrez-madera-no-5-45cmx45cm-_JM",
    "estado": "active",
    "precio": 116900,
-   "stock_publicado": 77,
+   "stock_publicado": 73,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "01411",
    "user_product_id": "MCOU5744856532",
@@ -985,7 +985,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-10-29T16:46:39"
+   "actualizado": "2026-11-29T20:28:39"
   },
   "01412": {
    "listing_id": "MCO2332803031",
@@ -2439,14 +2439,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591149252-ajedrez-caja-verde-grande-_JM",
    "estado": "active",
    "precio": 66800,
-   "stock_publicado": 26,
+   "stock_publicado": 24,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "03555",
    "user_product_id": "MCOU5745425866",
    "family_name": "Ajedrez Caja Verde Grande",
    "origen": "catalogo",
    "creado": "2026-10-29T17:03:15",
-   "actualizado": "2026-10-29T17:06:15"
+   "actualizado": "2026-11-29T20:28:47"
   },
   "03692": {
    "listing_id": "MCO4591136290",
@@ -3796,7 +3796,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591114722-ajedrez-caja-verde-pq-_JM",
    "estado": "active",
    "precio": 40700,
-   "stock_publicado": 99,
+   "stock_publicado": 97,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "05018",
    "user_product_id": "MCOU5695920049",
@@ -3823,7 +3823,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-10-29T17:28:05"
+   "actualizado": "2026-11-29T20:28:48"
   },
   "05023": {
    "listing_id": "MCO4591139284",
@@ -4841,14 +4841,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591129162-ajedrez-caja-negra-mediano-32cmx32cm-_JM",
    "estado": "active",
    "precio": 97100,
-   "stock_publicado": 35,
+   "stock_publicado": 34,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "2422800827607",
    "user_product_id": "MCOU5745596076",
    "family_name": "Ajedrez Caja Negra Mediano 32cmx32cm",
    "origen": "catalogo",
    "creado": "2026-10-29T17:40:19",
-   "actualizado": "2026-11-13T19:39:25"
+   "actualizado": "2026-11-29T20:28:51"
   },
   "4013594568951": {
    "listing_id": "MCO4591129172",
@@ -9006,14 +9006,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591132070-ajedrez-madera-_JM",
    "estado": "active",
    "precio": 51100,
-   "stock_publicado": 11,
+   "stock_publicado": 9,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "7702202518941",
    "user_product_id": "MCOU5696091917",
    "family_name": "Ajedrez Madera",
    "origen": "catalogo",
    "creado": "2026-10-29T18:08:04",
-   "actualizado": "2026-10-29T18:10:05"
+   "actualizado": "2026-11-29T20:29:02"
   },
   "7702202524003": {
    "listing_id": "MCO4591132072",
