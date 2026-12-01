@@ -19,14 +19,15 @@ arquitectura completa.
    commitea `catalogo.js`, `data/mapa_imagenes.json` y `assets/fotos`.
 4. Textos de la tienda: español de Colombia, tuteo, tono cálido. Los mensajes
    de commit del repo no llevan tildes (estilo histórico).
-5. Nunca commitear sin que pase el QA (regla 42/42 de `qa_e2e.py` y 38/38 de
-   `qa_carrito.py`, abajo).
+5. Nunca commitear sin que pase el QA (regla 42/42 de `qa_e2e.py`, 38/38 de
+   `qa_carrito.py` y 27/27 de `qa_movil.py`, abajo).
 
 ## Comandos de verificación
 
 ```bash
 python qa_e2e.py            # suite completa: 42/42 esperado (Playwright + WebKit)
 python qa_carrito.py        # carrito: identidad, aritmetica exacta, mensaje WhatsApp, vuelo y confeti (38/38)
+python qa_movil.py          # moviles: pagina en blanco (storage bloqueado/corrupto), fotos rotas y red lenta (27/27)
 python qa_ml.py             # adaptador ML offline: precios, atributos, payloads, estado (sin red ni costos)
 python hub/ml_diagnostico.py --payloads   # arma payloads ML con datos publicos, sin publicar ni rotar token
 python hub/mejorar_titulo.py --escribir   # titulos curados fase A (limpieza determinista) -> data/titulos_productos.json
@@ -587,6 +588,27 @@ es rechazado, el cron movió el remoto: `git pull --rebase origin main` y de nue
    rentabilidad, o baje de 50 unidades.
 
 ## Gotchas conocidos
+
+- **Página en blanco en algunos móviles (corregido 01-12-2026)**: el script
+  principal leía `localStorage`/`sessionStorage` SIN try/catch en nivel
+  superior (carrito, timer y atribución). En iOS con "Bloquear todas las
+  cookies", modo privado antiguo y WebViews sin almacenamiento esas lecturas
+  lanzan SecurityError y mataban TODO el script: grid sin pintar, imágenes
+  sin cargar, tienda muda. Igual con un `taiwanCart` corrupto (JSON roto).
+  Hoy todas las lecturas/escrituras de storage van blindadas y el carrito
+  vive en memoria si el navegador no deja persistir (el pedido sale igual
+  por WhatsApp). `qa_movil.py` (27/27) lo reproduce de raíz: F1 bloquea el
+  storage como iOS y exige grid + fotos + compra completa; F2 siembra un
+  carrito corrupto. Otras dos trampas del mismo síntema, también corregidas:
+  (a) `img.onerror = imgOnError` directo recibía el EVENTO y no el elemento
+  (crasheaba con foto rota), y (b) `imgOnError` comparaba `el.src` (absoluta)
+  contra `data-thumb` (relativa) — nunca iguales, re-asignaba el URL roto en
+  BUCLE (cientos de peticiones/segundo, foto en blanco eterna). Las fotos que
+  fallan mientras el script grande aún carga las rescata `barrerImagenesRotas()`
+  (en DOMContentLoaded y en window load) porque el guard temprano es no-op y
+  un error ya disparado no se redispara. En red lenta el catálogo (1 MB)
+  bloquea el parseo a mitad del body: se verifica en qa_movil F4 que el
+  header/hero pintan antes de que `catalogo.js` llegue (FCP < responseEnd).
 
 - Playwright sobre `file://` no registra Resource Timing de imágenes ni descarga
   en frío: para medir rendimiento real, probar contra el sitio publicado.

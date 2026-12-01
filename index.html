@@ -7000,7 +7000,17 @@
         }
 
         // Global variables
-        let cart = JSON.parse(localStorage.getItem('taiwanCart')) || [];
+        // LECTURAS BLINDADAS: en iOS con "Bloquear todas las cookies", en
+        // modo privado antiguo y en WebViews sin almacenamiento, tocar
+        // localStorage/sessionStorage lanza SecurityError. Aqui arriba son
+        // nivel superior: UNA excepcion mataba TODO el script principal y
+        // la tienda quedaba en blanco (grid sin pintar, imagenes sin
+        // cargar) en esos dispositivos. Lo mismo pasa con un carrito
+        // corrupto (JSON.parse de una cadena rota). El carrito nace vacio
+        // y el cliente puede comprar igual: el pedido viaja por WhatsApp.
+        let cart = [];
+        try { cart = JSON.parse(localStorage.getItem('taiwanCart')) || []; } catch (e) {}
+        if (!Array.isArray(cart)) cart = [];
         let sizeQuantities = {};
         let currentFilter = 'all';
         let currentSort = 'precio-desc';
@@ -7008,7 +7018,8 @@
 
         // Variables para el contador regresivo del carrito
         let cartTimerInterval;
-        let cartTimerStartTime = localStorage.getItem('cartTimerStartTime');
+        let cartTimerStartTime = null;
+        try { cartTimerStartTime = localStorage.getItem('cartTimerStartTime'); } catch (e) {}
         const CART_TIMER_DURATION = 30 * 60 * 1000; // 30 minutos en milisegundos
 
         /* ------------------------------------------------------------------
@@ -7021,7 +7032,11 @@
             const KEY = 'jt_atribucion';
             function capturar() {
                 const url = new URLSearchParams(window.location.search);
-                const guardado = JSON.parse(sessionStorage.getItem(KEY) || '{}');
+                // sessionStorage tambien lanza con el storage bloqueado
+                // (misma lectura blindada que el carrito arriba).
+                let guardado = {};
+                try { guardado = JSON.parse(sessionStorage.getItem(KEY) || '{}'); } catch (e) {}
+                if (!guardado || typeof guardado !== 'object') guardado = {};
                 const campos = ['ws', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'fbclid'];
                 let cambio = false;
                 campos.forEach(function (c) {
@@ -7451,7 +7466,11 @@
             }
             if (img) {
                 img.dataset.thumb = p.image;
-                img.onerror = imgOnError; // respaldo full -> thumb -> placeholder
+                // El navegador pasa el EVENTO al handler asignado por
+                // propiedad, no el elemento: con la foto rota, imgOnError
+                // recibia el evento, crasheaba (el.style es undefined) y el
+                // hero quedaba en blanco sin respaldo. Envoltorio con this.
+                img.onerror = function () { imgOnError(this); }; // respaldo full -> thumb -> placeholder
                 // Miniatura inmediata (ya en caché) y sube a /full/ al cargar.
                 img.src = p.image;
                 const cargaFull = new Image();
@@ -9052,19 +9071,52 @@
             el.style.visibility = '';
             // Si la foto en alta resolución (/full/) falla, se reintenta
             // primero con su miniatura (data-thumb) antes del placeholder.
+            // data-thumb guardaba la RUTA RELATIVA y el.src es SIEMPRE
+            // absoluta: la comparación nunca daba igual y el respaldo
+            // re-asignaba el mismo URL roto en bucle (cientos de reintentos
+            // por segundo, la foto en blanco para siempre). Se resuelve la
+            // ruta a URL absoluta antes de comparar.
             const thumb = el.getAttribute('data-thumb');
-            if (thumb && el.src !== thumb) {
-                el.dataset.fbkFrom = el.src;
-                el.src = thumb;
-                return;
+            if (thumb) {
+                let urlThumb = thumb;
+                try { urlThumb = new URL(thumb, location.href).href; } catch (e) {}
+                if (el.src !== urlThumb) {
+                    el.dataset.fbkFrom = el.src;
+                    el.src = urlThumb;
+                    return;
+                }
             }
-            if (el.dataset.fbkFrom === el.src) return;
+            // fbkFrom evita bucles: recuerda la URL que ya se reemplazo.
+            // Solo frena cuando NO hay nada mejor que hacer (ya estamos en
+            // el placeholder): si el mismo src roto se re-asigna mas tarde
+            // (el heroe se rellena dos veces al arrancar), el respaldo debe
+            // volver a operar — antes el guard quedaba "atorado" y la foto
+            // se quedaba en blanco para siempre.
+            if (el.dataset.fbkFrom === el.src && el.src === PLACEHOLDER_IMG) return;
             el.dataset.fbkFrom = el.src;
             el.src = PLACEHOLDER_IMG;
             // Los marcos con fondo difuminado (--img) también muestran la
             // foto: se actualizan para no dejar un rectángulo vacío.
             const cont = el.closest('.card-slide, .carousel-image-container, .lightbox-main, .testimonial-image-container');
             if (cont) cont.style.setProperty('--img', `url("${PLACEHOLDER_IMG}")`);
+        }
+
+        // Rescate de fotos que fallaron MIENTRAS el script principal no
+        // habia cargado: el guard temprano (arriba del head) es un no-op,
+        // y un <img> que ya dispara su error no lo vuelve a disparar —
+        // quedaba roto/en blanco PARA SIEMPRE (visible en moviles lentos,
+        // donde el script grande tarda en llegar y las fotos estaticas del
+        // arranque pueden fallar antes). El barrido las pasa por el
+        // imgOnError completo; las que aun cargan conservan su onerror.
+        function barrerImagenesRotas() {
+            try {
+                document.querySelectorAll('img').forEach(img => {
+                    if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) {
+                        delete img.dataset.fbkFrom;   // el rescate nunca se bloquea
+                        imgOnError(img);
+                    }
+                });
+            } catch (e) {}
         }
 
         // Fotos de un producto, venga con 1 o con N
@@ -9111,6 +9163,8 @@
             actualizarPrecioHero();
             actualizarHeroDestacado();
             renderFavoritos();
+            barrerImagenesRotas();   // rescata fotos que fallaron con el guard temprano (no-op)
+            window.addEventListener('load', barrerImagenesRotas);
 
             // Enlace directo a un producto (?producto=slug): llega de los
             // pedidos de WhatsApp y de enlaces compartidos — abre la ficha
@@ -10045,7 +10099,7 @@
                 return;
             }
 
-            localStorage.setItem('taiwanCart', JSON.stringify(cart));
+            try { localStorage.setItem('taiwanCart', JSON.stringify(cart)); } catch (e) {}
             updateCartUI();
             updateCartCount();
 
@@ -10346,7 +10400,7 @@
         function startCartTimer() {
             if (!cartTimerStartTime) {
                 cartTimerStartTime = Date.now();
-                localStorage.setItem('cartTimerStartTime', cartTimerStartTime);
+                try { localStorage.setItem('cartTimerStartTime', cartTimerStartTime); } catch (e) {}
             }
             
             updateCartTimer();
@@ -10399,13 +10453,13 @@
         function clearCartTimer() {
             // Se acabo el tiempo del contador: se reinicia el contador,
             // NUNCA el carrito del cliente (eso costaba pedidos ya armados).
-            localStorage.removeItem('cartTimerStartTime');
+            try { localStorage.removeItem('cartTimerStartTime'); } catch (e) {}
             cartTimerStartTime = null;
             hideCartTimer();
 
             if (CONFIG.vaciarCarritoAlExpirar) {
                 cart = [];
-                localStorage.removeItem('taiwanCart');
+                try { localStorage.removeItem('taiwanCart'); } catch (e) {}
                 updateCartUI();
                 updateCartCount();
                 showNotification('Tu carrito se vaci\u00f3 por inactividad.', 'error');
@@ -10415,8 +10469,8 @@
         function vaciarCarrito() {
             cart = [];
             sizeQuantities = {};
-            localStorage.removeItem('taiwanCart');
-            localStorage.removeItem('cartTimerStartTime');
+            try { localStorage.removeItem('taiwanCart'); } catch (e) {}
+            try { localStorage.removeItem('cartTimerStartTime'); } catch (e) {}
             cartTimerStartTime = null;
             hideCartTimer();
             updateCartUI();
@@ -10586,7 +10640,7 @@
                 cart[index].quantity = newQuantity;
             }
             
-            localStorage.setItem('taiwanCart', JSON.stringify(cart));
+            try { localStorage.setItem('taiwanCart', JSON.stringify(cart)); } catch (e) {}
             updateCartUI();
             updateCartCount();
         }
@@ -10607,7 +10661,7 @@
             }
 
             cart.splice(index, 1);
-            localStorage.setItem('taiwanCart', JSON.stringify(cart));
+            try { localStorage.setItem('taiwanCart', JSON.stringify(cart)); } catch (e) {}
             updateCartUI();
             updateCartCount();
         }
