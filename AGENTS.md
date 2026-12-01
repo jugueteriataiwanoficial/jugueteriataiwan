@@ -609,6 +609,13 @@ es rechazado, el cron movió el remoto: `git pull --rebase origin main` y de nue
   un error ya disparado no se redispara. En red lenta el catálogo (1 MB)
   bloquea el parseo a mitad del body: se verifica en qa_movil F4 que el
   header/hero pintan antes de que `catalogo.js` llegue (FCP < responseEnd).
+  OJO con los umbrales de los QA: el inventario cambia 4×/día (cron), así
+  que los conteos van RELATIVOS a `CATALOGO_BASE` (>1000 base, >500
+  visibles), nunca cifras fijas — un umbral fijo se rompe a la primera
+  corrida del cron (visto 01-12-2026: 1880 → 1787 base, 1418 visibles).
+  qa_movil corre contra un servidor HTTP local (127.0.0.1:8931, paridad
+  con GitHub Pages) porque las rutas abortadas y el throttle CDP de la
+  F4 no funcionan sobre `file://`.
 
 - Playwright sobre `file://` no registra Resource Timing de imágenes ni descarga
   en frío: para medir rendimiento real, probar contra el sitio publicado.
@@ -629,6 +636,11 @@ es rechazado, el cron movió el remoto: `git pull --rebase origin main` y de nue
   roja y el refresh token rotado se pierde (en main queda un blob viejo ya
   consumido): hay que recuperar con `python hub/canal_ml.py --autorizar` y
   reconciliar el estado (`--reconciliar`) para no reintentar altas ya creadas.
+  Variante local (vista 01-12-2026 al pushear trabajo humano): un commit local
+  viejo sin pushear choca en `git pull --rebase` contra el estado generado
+  (`data/canal_ml.json`); se resuelve con `git checkout --theirs
+  data/canal_ml.json` (el estado lo regenera el cron: manda el del remoto) y
+  `git rebase --continue` — el CÓDIGO del commit local sí sube completo.
 - QA de WebKit: tocar una foto del lightbox solo cuando la miniatura de la
   tarjeta ya cargó (nadie toca una foto que no ve); si el QA de WebKit móvil
   falla por tiempo, revisar primero si es la red, no el código.
