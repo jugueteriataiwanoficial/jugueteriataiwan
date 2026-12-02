@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T02:10:24",
+ "actualizado": "2026-12-02T10:55:56",
  "por_codigo": {
   "6922982299125": {
    "slug": "animales-pq-en-bolsa-1",
@@ -2281,7 +2281,7 @@
   },
   "6920660547476": {
    "slug": "sobre-sorpresa-pokemon",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/6920660547476-2.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/6920660547476.jpg",
    "nombre": "SOBRE SORPRESA POKEMON"
   },
   "6972466120346": {
@@ -4548,12 +4548,12 @@
   },
   "7702202261151": {
    "slug": "tabla-juego-didactico-rompecabeza-alto-relieve-de-4-piezas-dinosaurio-madera",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202261151-3.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202261151-2.jpg",
    "nombre": "TABLA JUEGO DIDACTICO ROMPECABEZA ALTO RELIEVE DE 4 PIEZAS DINOSAURIO MADERA"
   },
   "7702202411211": {
    "slug": "termo-surtido-estampado-de-500ml",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202411211-3.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202411211-2.jpg",
    "nombre": "TERMO SURTIDO ESTAMPADO DE 500ML"
   },
   "99977": {
@@ -5173,7 +5173,7 @@
   },
   "00888": {
    "slug": "caja-juguete-dinosaurio-con-malumeta",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/00888-2.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/00888.jpg",
    "nombre": "CAJA JUGUETE DINOSAURIO CON MALUMETA"
   },
   "2026888802220": {
@@ -5628,7 +5628,7 @@
   },
   "7702202411303": {
    "slug": "termo-pastel-con-stiker-x3",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202411303.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202411303-4.jpg",
    "nombre": "TERMO PASTEL CON STIKER X3"
   },
   "7702202524003": {
@@ -6009,7 +6009,7 @@
   },
   "2024011223645": {
    "slug": "bolsa-sonaleros-pandereta",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/2024011223645.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/2024011223645-2.jpg",
    "nombre": "BOLSA SONALEROS PANDERETA"
   },
   "6603888903667": {
@@ -6357,8 +6357,7 @@
   "J-15526-1": {
    "slug": "desestresante-liquido-pan-chino-caritas-1",
    "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/J-15526-1-1.jpeg",
-   "nombre": "DESESTRESANTE LIQUIDO PAN CHINO",
-   "imagen_web": "https://jugueteriataiwan.com/storage/products/28885/thumb/06e57814-962d-4050-9aac-3fcb9aacf5c9.webp"
+   "nombre": "DESESTRESANTE LIQUIDO PAN CHINO"
   },
   "00917": {
    "slug": "caja-kit-de-unas-con-circulo",
@@ -6560,7 +6559,7 @@
   },
   "7702202305657": {
    "slug": "caja-piramide-redonda-2x2-qytoys-speedcube",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202305657-3.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7702202305657-2.jpg",
    "nombre": "CAJA PIRAMIDE REDONDA 2X2 QYTOYS SPEEDCUBE"
   },
   "7702202644909": {
@@ -9171,7 +9170,7 @@
   },
   "01847": {
    "slug": "bolsa-munecos-tortuga-x4",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/01847-2.jpg",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/01847.jpg",
    "nombre": "BOLSA MUÑECOS TORTUGA X4"
   },
   "7702232655272": {
@@ -9889,7 +9888,7 @@
   },
   "01920": {
    "slug": "muneco-cuarta-luna",
-   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/01920-1.png",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/01920-2-1.png",
    "nombre": "MUÑECO CUARTA LUNA"
   },
   "05049": {
@@ -10796,6 +10795,21 @@
    "slug": "caja-juego-de-mesa-loteria-varios-modelos",
    "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/7707353151290-1.jpeg",
    "nombre": "CAJA JUEGO DE MESA LOTERIA VARIOS MODELOS"
+  },
+  "03595": {
+   "slug": "goku-nube",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/03595-1.jpg",
+   "nombre": "GOKU NUBE"
+  },
+  "02960": {
+   "slug": "coleccion-pokemon-x6",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/02960-1.jpg",
+   "nombre": "COLECCION POKEMON X6"
+  },
+  "SE9791": {
+   "slug": "arena-moldeable-cartera-bolsa",
+   "imagen": "https://jugueteriataiwan.goldpos.com.co/Files/Images/SE9791-1.jpeg",
+   "nombre": "ARENA MOLDEABLE CARTERA BOLSA"
   }
  }
 }
