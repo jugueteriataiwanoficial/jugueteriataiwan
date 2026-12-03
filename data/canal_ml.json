@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-02T10:59:12",
+ "actualizado": "2026-12-03T15:03:53",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -93,14 +93,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332764241-caja-juguete-camion-de-basura-verde-con-luces-y-sonido-_JM",
    "estado": "active",
    "precio": 35400,
-   "stock_publicado": 59,
+   "stock_publicado": 62,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "00752",
    "user_product_id": "MCOU5744712060",
    "family_name": "Caja Juguete Camion De Basura Verde Con Luces Y Sonido",
    "origen": "catalogo",
    "creado": "2026-10-29T15:07:41",
-   "actualizado": "2026-12-02T10:48:20",
+   "actualizado": "2026-12-03T15:02:38",
    "desc_sha": "8db98be91348",
    "titulo_error": {
     "deseado": "Caja Juguete Camión de Basura Verde con Luces y Sonido",
@@ -367,14 +367,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332802073-bolsa-estufa-plastico-_JM",
    "estado": "active",
    "precio": 35400,
-   "stock_publicado": 73,
+   "stock_publicado": 74,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "01253",
    "user_product_id": "MCOU5695150313",
    "family_name": "Bolsa Estufa Plastico",
    "origen": "catalogo",
    "creado": "2026-10-29T15:09:02",
-   "actualizado": "2026-12-02T10:48:39",
+   "actualizado": "2026-12-03T15:02:41",
    "desc_sha": "a1e23c11bce8",
    "titulo_error": {
     "deseado": "Bolsa Estufa Plástico Juguete",
@@ -1221,7 +1221,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332803027-ajedrez-madera-no-5-45cmx45cm-_JM",
    "estado": "active",
    "precio": 100600,
-   "stock_publicado": 74,
+   "stock_publicado": 68,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "01411",
    "user_product_id": "MCOU5744856532",
@@ -1248,7 +1248,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-02T10:48:55",
+   "actualizado": "2026-12-03T15:02:43",
    "desc_sha": "66ad069b3e32",
    "titulo_error": {
     "deseado": "Ajedrez Madera No. 5 45x45cm",
@@ -2183,14 +2183,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332813397-carta-brillante-dragonball-x55-_JM",
    "estado": "active",
    "precio": 27500,
-   "stock_publicado": 20,
+   "stock_publicado": 19,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "02305",
    "user_product_id": "MCOU5695733595",
    "family_name": "Carta Brillante Dragonball X55",
    "origen": "catalogo",
    "creado": "2026-10-29T16:48:12",
-   "actualizado": "2026-12-02T10:49:26",
+   "actualizado": "2026-12-03T15:02:48",
    "desc_sha": "0001a4a6d1e2"
   },
   "02323": {
@@ -2887,14 +2887,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591136160-caramba-extremo-6-puestos-_JM",
    "estado": "active",
    "precio": 42900,
-   "stock_publicado": 59,
+   "stock_publicado": 58,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "03266",
    "user_product_id": "MCOU5745421628",
    "family_name": "Caramba Extremo 6 Puestos",
    "origen": "catalogo",
    "creado": "2026-10-29T17:02:38",
-   "actualizado": "2026-12-02T10:49:52",
+   "actualizado": "2026-12-03T15:02:55",
    "desc_sha": "5cbe44c7464d"
   },
   "03270": {
@@ -3288,14 +3288,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591123768-baraja-espanola-blanco-original-_JM",
    "estado": "active",
    "precio": 23300,
-   "stock_publicado": 37,
+   "stock_publicado": 57,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "03723",
    "user_product_id": "MCOU5695815911",
    "family_name": "Baraja Española Blanco Original",
    "origen": "catalogo",
    "creado": "2026-10-29T17:03:50",
-   "actualizado": "2026-12-02T10:50:04",
+   "actualizado": "2026-12-03T15:02:56",
    "desc_sha": "1651fcbfb460"
   },
   "03733": {
@@ -3787,14 +3787,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591137056-moto-deportiva-metalico-_JM",
    "estado": "active",
    "precio": 42300,
-   "stock_publicado": 14,
+   "stock_publicado": 16,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "04355",
    "user_product_id": "MCOU5745457988",
    "family_name": "Moto Deportiva Metalico",
    "origen": "catalogo",
    "creado": "2026-10-29T17:08:07",
-   "actualizado": "2026-12-02T10:50:19",
+   "actualizado": "2026-12-03T15:02:57",
    "desc_sha": "22200cf80961",
    "titulo_error": {
     "deseado": "Moto Deportiva Metálico Juguete",
@@ -5487,14 +5487,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591140070-bolsa-libro-de-agua-mediano-_JM",
    "estado": "active",
    "precio": 21600,
-   "stock_publicado": 68,
+   "stock_publicado": 65,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "2022121402042",
    "user_product_id": "MCOU5695943729",
    "family_name": "Bolsa Libro De Agua Mediano",
    "origen": "catalogo",
    "creado": "2026-10-29T17:31:22",
-   "actualizado": "2026-12-02T10:51:10",
+   "actualizado": "2026-12-03T15:03:01",
    "desc_sha": "3ed88a37b30c"
   },
   "2023090100229": {
@@ -5879,14 +5879,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591153698-carro-moderno-moder-car-_JM",
    "estado": "active",
    "precio": 72000,
-   "stock_publicado": 65,
+   "stock_publicado": 63,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888802220",
    "user_product_id": "MCOU5745586400",
    "family_name": "Carro Moderno Moder Car",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:13",
-   "actualizado": "2026-12-02T10:51:23",
+   "actualizado": "2026-12-03T15:03:11",
    "desc_sha": "42f629612c72"
   },
   "2026888804132": {
@@ -5939,14 +5939,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116330-pista-neon-carro-pila-luz-con-numero-_JM",
    "estado": "active",
    "precio": 94300,
-   "stock_publicado": 21,
+   "stock_publicado": 19,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888805337",
    "user_product_id": "MCOU5745588390",
    "family_name": "Pista Neon Carro Pila Luz Con Numero",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:34",
-   "actualizado": "2026-12-02T10:51:25",
+   "actualizado": "2026-12-03T15:03:12",
    "desc_sha": "4096a276d028",
    "titulo_error": {
     "deseado": "Pista Neón Carro Pila Luz con Número",
@@ -6021,14 +6021,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116418-carro-robot-transformable-2-colores-_JM",
    "estado": "active",
    "precio": 75000,
-   "stock_publicado": 18,
+   "stock_publicado": 16,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888807539",
    "user_product_id": "MCOU5745592246",
    "family_name": "Carro Robot Transformable 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:37:02",
-   "actualizado": "2026-12-02T10:51:27",
+   "actualizado": "2026-12-03T15:03:12",
    "desc_sha": "8d8b0ef41d63"
   },
   "2026888807768": {
@@ -6531,14 +6531,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591141908-carro-didactico-construccion-x2-en-bolsa-_JM",
    "estado": "active",
    "precio": 33900,
-   "stock_publicado": 37,
+   "stock_publicado": 36,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "6603888892527",
    "user_product_id": "MCOU5745599166",
    "family_name": "Carro Didactico Construccion X2 En Bolsa",
    "origen": "catalogo",
    "creado": "2026-10-29T17:41:58",
-   "actualizado": "2026-12-02T10:51:42",
+   "actualizado": "2026-12-03T15:03:13",
    "desc_sha": "a9f70bb9b581",
    "titulo_error": {
     "deseado": "Carro Didáctico Construcción x2 en Bolsa",
@@ -6738,14 +6738,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591129576-pista-de-carro-en-caja-_JM",
    "estado": "active",
    "precio": 42900,
-   "stock_publicado": 6,
+   "stock_publicado": 5,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888896396",
    "user_product_id": "MCOU5745599948",
    "family_name": "Pista De Carro En Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T17:43:02",
-   "actualizado": "2026-12-02T10:51:48",
+   "actualizado": "2026-12-03T15:03:14",
    "desc_sha": "f44ebe926c89"
   },
   "6603888898048": {
@@ -6985,14 +6985,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155226-set-postre-bolsa-x2-canastas-cocina-_JM",
    "estado": "active",
    "precio": 21900,
-   "stock_publicado": 81,
+   "stock_publicado": 75,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888904237",
    "user_product_id": "MCOU5745622342",
    "family_name": "Set Postre Bolsa X2 Canastas Cocina",
    "origen": "catalogo",
    "creado": "2026-10-29T17:45:57",
-   "actualizado": "2026-12-02T10:51:56",
+   "actualizado": "2026-12-03T15:03:15",
    "desc_sha": "fba3787e5087"
   },
   "6603888904558": {
@@ -7205,14 +7205,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155250-lanza-bolas-de-hidrogel-pila-recargable-_JM",
    "estado": "active",
    "precio": 75000,
-   "stock_publicado": 14,
+   "stock_publicado": 16,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888921883",
    "user_product_id": "MCOU5745617872",
    "family_name": "Lanza Bolas De Hidrogel (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:46:35",
-   "actualizado": "2026-12-02T10:52:04",
+   "actualizado": "2026-12-03T15:03:17",
    "desc_sha": "7065984643f7"
   },
   "6603888922033": {
@@ -7572,14 +7572,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155386-mula-ninera-con-carros-2-colores-_JM",
    "estado": "active",
    "precio": 42300,
-   "stock_publicado": 47,
+   "stock_publicado": 49,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888923856",
    "user_product_id": "MCOU5696004475",
    "family_name": "Mula Niñera Con Carros 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:47:45",
-   "actualizado": "2026-12-02T10:52:16",
+   "actualizado": "2026-12-03T15:03:20",
    "desc_sha": "b5424b5efb48"
   },
   "6603888923917": {
@@ -7619,14 +7619,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130188-maquillaje-treza-con-accesorios-_JM",
    "estado": "active",
    "precio": 37800,
-   "stock_publicado": 66,
+   "stock_publicado": 68,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888924464",
    "user_product_id": "MCOU5696006813",
    "family_name": "Maquillaje Treza Con Accesorios",
    "origen": "catalogo",
    "creado": "2026-10-29T17:48:01",
-   "actualizado": "2026-12-02T10:52:17",
+   "actualizado": "2026-12-03T15:03:21",
    "desc_sha": "b6ee9622adec"
   },
   "6603888924594": {
@@ -7635,14 +7635,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591142910-caja-registradora-con-accesorios-pilas-nina-_JM",
    "estado": "active",
    "precio": 153800,
-   "stock_publicado": 9,
+   "stock_publicado": 7,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888924594",
    "user_product_id": "MCOU5696020309",
    "family_name": "Caja Registradora Con Accesorios (pilas) Niña",
    "origen": "catalogo",
    "creado": "2026-10-29T17:50:41",
-   "actualizado": "2026-12-02T10:52:18",
+   "actualizado": "2026-12-03T15:03:21",
    "desc_sha": "23fd69d529e6"
   },
   "6603888925058": {
@@ -7689,14 +7689,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155680-set-carro-de-construccion-dinosaurios-x-4-en-bolsa-_JM",
    "estado": "active",
    "precio": 42300,
-   "stock_publicado": 72,
+   "stock_publicado": 71,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888925218",
    "user_product_id": "MCOU5696020665",
    "family_name": "Set Carro De Construccion Dinosaurios X 4 En Bolsa",
    "origen": "catalogo",
    "creado": "2026-10-29T17:51:09",
-   "actualizado": "2026-12-02T10:52:20",
+   "actualizado": "2026-12-03T15:03:22",
    "desc_sha": "7c99200b2f9a",
    "titulo_error": {
     "deseado": "Set Carro de Construcción Dinosaurios x4 en Bolsa",
@@ -7865,14 +7865,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591142974-transformer-en-caja-2-motivos-_JM",
    "estado": "active",
    "precio": 183600,
-   "stock_publicado": 3,
+   "stock_publicado": 2,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888926017",
    "user_product_id": "MCOU5696022559",
    "family_name": "Transformer En Caja 2 Motivos",
    "origen": "catalogo",
    "creado": "2026-10-29T17:51:47",
-   "actualizado": "2026-12-02T10:52:25",
+   "actualizado": "2026-12-03T15:03:23",
    "desc_sha": "0a67d11d6cc5"
   },
   "6603888926055": {
@@ -8199,14 +8199,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155874-set-de-postre-en-bolsa-_JM",
    "estado": "active",
    "precio": 30400,
-   "stock_publicado": 58,
+   "stock_publicado": 52,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888928462",
    "user_product_id": "MCOU5745648210",
    "family_name": "Set De Postre En Bolsa",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:45",
-   "actualizado": "2026-12-02T10:52:36",
+   "actualizado": "2026-12-03T15:03:26",
    "desc_sha": "7d3e616b394b"
   },
   "6603888928516": {
@@ -8215,14 +8215,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155876-set-doctora-infantil-en-maleta-2-colores-_JM",
    "estado": "active",
    "precio": 27400,
-   "stock_publicado": 99,
+   "stock_publicado": 31,
    "categoria_ml": "MCO352340",
    "seller_custom_field": "6603888928516",
    "user_product_id": "MCOU5696031115",
    "family_name": "Set Doctora Infantil En Maleta 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:49",
-   "actualizado": "2026-12-02T10:52:37",
+   "actualizado": "2026-12-03T15:03:27",
    "desc_sha": "8a01a57c4a00",
    "titulo_error": {
     "deseado": "Set de doctor infantil en maleta rosa",
@@ -8495,14 +8495,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155900-mesa-con-bloques-de-construccion-x148-pcs-con-silla-_JM",
    "estado": "active",
    "precio": 280300,
-   "stock_publicado": 17,
+   "stock_publicado": 16,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "6603888929261",
    "user_product_id": "MCOU5745656018",
    "family_name": "Mesa Con Bloques De Construccion X148 Pcs Con Silla",
    "origen": "catalogo",
    "creado": "2026-10-29T17:53:20",
-   "actualizado": "2026-12-02T10:52:43",
+   "actualizado": "2026-12-03T15:03:28",
    "desc_sha": "e452e955d7dc",
    "titulo_error": {
     "deseado": "Mesa con Bloques de Construcción x148 piezas con Silla",
@@ -8539,14 +8539,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130964-carro-lanza-bolas-hidrogel-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 146400,
-   "stock_publicado": 6,
+   "stock_publicado": 4,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929407",
    "user_product_id": "MCOU5745657660",
    "family_name": "Carro Lanza Bolas Hidrogel Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:23",
-   "actualizado": "2026-12-02T10:52:44",
+   "actualizado": "2026-12-03T15:03:29",
    "desc_sha": "db5775332c79"
   },
   "6603888929551": {
@@ -8555,7 +8555,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130976-carro-control-remoto-pilas-_JM",
    "estado": "active",
    "precio": 57100,
-   "stock_publicado": 61,
+   "stock_publicado": 57,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929551",
    "user_product_id": "MCOU5696040631",
@@ -8582,7 +8582,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-02T10:52:45",
+   "actualizado": "2026-12-03T15:03:29",
    "desc_sha": "be5bd2e16467",
    "titulo_error": {
     "deseado": "Carro control remoto a pilas deportivo",
@@ -8689,7 +8689,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131010-carro-gd-de-impulso-en-bolsa-_JM",
    "estado": "active",
    "precio": 36300,
-   "stock_publicado": 97,
+   "stock_publicado": 99,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888930229",
    "user_product_id": "MCOU5696043965",
@@ -8716,7 +8716,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-02T10:52:49",
+   "actualizado": "2026-12-03T15:03:30",
    "desc_sha": "74b29253c360",
    "titulo_error": {
     "deseado": "Carro de juguete de impulso Sky en bolsa",
@@ -8835,14 +8835,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131030-set-tienda-con-caja-registradora-y-accesorios-_JM",
    "estado": "active",
    "precio": 57100,
-   "stock_publicado": 5,
+   "stock_publicado": 3,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888930458",
    "user_product_id": "MCOU5696046113",
    "family_name": "Set Tienda Con Caja Registradora Y Accesorios",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:03",
-   "actualizado": "2026-12-02T10:52:53",
+   "actualizado": "2026-12-03T15:03:33",
    "desc_sha": "3f821a4ba569"
   },
   "6603888930465": {
@@ -9229,7 +9229,7 @@
    "listing_id": "MCO4591156258",
    "titulo": "Carro Constructor Surtido",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156258-carro-constructor-surtido-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 30400,
    "stock_publicado": 52,
    "categoria_ml": "MCO433685",
@@ -9238,7 +9238,7 @@
    "family_name": "Carro Constructor Surtido",
    "origen": "catalogo",
    "creado": "2026-10-29T17:57:13",
-   "actualizado": "2026-12-02T10:53:06",
+   "actualizado": "2026-12-03T15:03:35",
    "desc_sha": "7e8f58369ea3",
    "titulo_error": {
     "deseado": "Carro Constructor Surtido Juguete",
@@ -9694,14 +9694,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118944-carro-carreras-de-arenas-_JM",
    "estado": "active",
    "precio": 27400,
-   "stock_publicado": 67,
+   "stock_publicado": 61,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6931442691294",
    "user_product_id": "MCOU5696062019",
    "family_name": "Carro Carreras De Arenas",
    "origen": "catalogo",
    "creado": "2026-10-29T17:59:47",
-   "actualizado": "2026-12-02T10:53:19",
+   "actualizado": "2026-12-03T15:03:37",
    "desc_sha": "bc720d9d5373",
    "titulo_error": {
     "deseado": "Carro carreras de arenas Super Racing",
@@ -10271,14 +10271,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156784-casa-bluey-caja-_JM",
    "estado": "active",
    "precio": 88500,
-   "stock_publicado": 10,
+   "stock_publicado": 8,
    "categoria_ml": "MCO176632",
    "seller_custom_field": "6985211123769",
    "user_product_id": "MCOU5745694550",
    "family_name": "Casa Bluey Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T18:03:12",
-   "actualizado": "2026-12-02T10:53:34",
+   "actualizado": "2026-12-03T15:03:38",
    "desc_sha": "92f7f32b4513",
    "titulo_error": {
     "deseado": "Casa Bluey Caja Juguete",
@@ -11566,14 +11566,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591132072-bingo-set-_JM",
    "estado": "active",
    "precio": 96100,
-   "stock_publicado": 65,
+   "stock_publicado": 64,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "7702202524003",
    "user_product_id": "MCOU5745717966",
    "family_name": "Bingo Set",
    "origen": "catalogo",
    "creado": "2026-10-29T18:08:07",
-   "actualizado": "2026-12-02T10:54:11",
+   "actualizado": "2026-12-03T15:03:43",
    "desc_sha": "0593ecee9e75",
    "titulo_error": {
     "deseado": "Bingo Set Juego de Mesa",
@@ -12186,14 +12186,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591144764-tridomino-caja-roja-_JM",
    "estado": "active",
    "precio": 85500,
-   "stock_publicado": 39,
+   "stock_publicado": 38,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "7703493022445",
    "user_product_id": "MCOU5696111163",
    "family_name": "Tridomino Caja Roja",
    "origen": "catalogo",
    "creado": "2026-10-29T18:11:46",
-   "actualizado": "2026-12-02T10:54:31",
+   "actualizado": "2026-12-03T15:03:43",
    "desc_sha": "b07db32b484c",
    "titulo_error": {
     "deseado": "Tridomino Caja Roja Juego de Mesa",
@@ -12316,14 +12316,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591157648-caja-juguete-princesa-angel-girl-surtido-_JM",
    "estado": "active",
    "precio": 35400,
-   "stock_publicado": 77,
+   "stock_publicado": 75,
    "categoria_ml": "MCO416865",
    "seller_custom_field": "7706888846237",
    "user_product_id": "MCOU5696113609",
    "family_name": "Caja Juguete Princesa Angel Girl Surtido",
    "origen": "catalogo",
    "creado": "2026-10-29T18:12:28",
-   "actualizado": "2026-12-02T10:54:37",
+   "actualizado": "2026-12-03T15:03:45",
    "desc_sha": "9ed0287763aa"
   },
   "7706888861124": {
@@ -13008,14 +13008,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591158108-set-cubiertos-_JM",
    "estado": "active",
    "precio": 25100,
-   "stock_publicado": 38,
+   "stock_publicado": 42,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "7709976330137",
    "user_product_id": "MCOU5696125351",
    "family_name": "Set Cubiertos",
    "origen": "catalogo",
    "creado": "2026-10-29T18:16:08",
-   "actualizado": "2026-12-02T10:54:57",
+   "actualizado": "2026-12-03T15:03:47",
    "desc_sha": "4e42b5628495",
    "titulo_error": {
     "deseado": "Set Cubiertos Juguete",
@@ -13376,7 +13376,7 @@
    "listing_id": "MCO2332921205",
    "titulo": "Fichas Casino X100 Monedas Caja Transparente",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332921205-fichas-casino-x100-monedas-caja-transparente-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 58100,
    "stock_publicado": 11,
    "categoria_ml": "MCO1161",
@@ -13385,7 +13385,7 @@
    "family_name": "Fichas Casino X100 Monedas Caja Transparente",
    "origen": "catalogo",
    "creado": "2026-10-29T18:58:40",
-   "actualizado": "2026-12-02T10:55:08",
+   "actualizado": "2026-12-03T15:03:50",
    "desc_sha": "8f7c0c754f17"
   },
   "9800025102311": {
@@ -13890,7 +13890,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332987591-caja-juguete-princesa-elsa-fashion-girl-3d-light-_JM",
    "estado": "active",
    "precio": 58100,
-   "stock_publicado": 51,
+   "stock_publicado": 48,
    "categoria_ml": "MCO413461",
    "seller_custom_field": "2019030602328",
    "user_product_id": "MCOU5746024258",
@@ -13917,7 +13917,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-02T10:51:09",
+   "actualizado": "2026-12-03T15:03:00",
    "desc_sha": "a72fa950662d"
   },
   "2023100269793": {
@@ -13954,14 +13954,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332987621-caja-registradora-con-pilas-luz-ysonido-en-caja-_JM",
    "estado": "active",
    "precio": 94300,
-   "stock_publicado": 16,
+   "stock_publicado": 15,
    "categoria_ml": "MCO413461",
    "seller_custom_field": "6603888928073",
    "user_product_id": "MCOU5746024570",
    "family_name": "Caja Registradora Con Pilas Luz Ysonido En Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T19:19:23",
-   "actualizado": "2026-12-02T10:52:34",
+   "actualizado": "2026-12-03T15:03:25",
    "desc_sha": "e4bd24e26aa2"
   },
   "6603888931462": {
@@ -13970,14 +13970,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332949543-set-de-herramientas-negra-pilas-kits-de-herramientas-_JM",
    "estado": "active",
    "precio": 95800,
-   "stock_publicado": 25,
+   "stock_publicado": 24,
    "categoria_ml": "MCO432838",
    "seller_custom_field": "6603888931462",
    "user_product_id": "MCOU5696398559",
    "family_name": "Set De Herramientas Negra (pilas) Kits De Herramientas",
    "origen": "catalogo",
    "creado": "2026-10-29T19:19:26",
-   "actualizado": "2026-12-02T10:52:57",
+   "actualizado": "2026-12-03T15:03:34",
    "desc_sha": "7a54d8899a79",
    "titulo_error": {
     "deseado": "Set de Herramientas Negra (pilas)",
@@ -13992,14 +13992,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332923831-caja-juguete-princesa-ana-rotating-princess-_JM",
    "estado": "active",
    "precio": 36900,
-   "stock_publicado": 47,
+   "stock_publicado": 45,
    "categoria_ml": "MCO413461",
    "seller_custom_field": "7706888846206",
    "user_product_id": "MCOU5696398629",
    "family_name": "Caja Juguete Princesa Ana Rotating Princess",
    "origen": "catalogo",
    "creado": "2026-10-29T19:19:29",
-   "actualizado": "2026-12-02T10:54:36",
+   "actualizado": "2026-12-03T15:03:44",
    "desc_sha": "06c879c26a9e"
   },
   "7706888846213": {
@@ -14008,14 +14008,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332974907-caja-juguete-princesa-elsa-beautiful-rotating-_JM",
    "estado": "active",
    "precio": 42900,
-   "stock_publicado": 20,
+   "stock_publicado": 18,
    "categoria_ml": "MCO413461",
    "seller_custom_field": "7706888846213",
    "user_product_id": "MCOU5746023392",
    "family_name": "Caja Juguete Princesa Elsa Beautiful Rotating",
    "origen": "catalogo",
    "creado": "2026-10-29T19:19:39",
-   "actualizado": "2026-12-02T10:54:36",
+   "actualizado": "2026-12-03T15:03:44",
    "desc_sha": "06900ccea6f9"
   },
   "7120251150873": {
@@ -14059,7 +14059,7 @@
    "listing_id": "MCO2412133535",
    "titulo": "Carro Constructor En Bolsa Vehículos Sin Control Remoto",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2412133535-carro-constructor-en-bolsa-vehiculos-sin-control-remoto-_JM",
-   "estado": "paused",
+   "estado": "active",
    "precio": 39300,
    "stock_publicado": 99,
    "categoria_ml": "MCO433685",
@@ -14067,13 +14067,14 @@
    "user_product_id": "MCOU5866941691",
    "family_name": "Carro Constructor En Bolsa Vehículos Sin Control Remoto",
    "origen": "catalogo",
-   "creado": "2026-12-02T10:55:32"
+   "creado": "2026-12-02T10:55:32",
+   "actualizado": "2026-12-03T15:03:17"
   },
   "7707353151290": {
    "listing_id": "MCO2412146101",
    "titulo": "Caja Juego De Mesa Loteria Varios Modelos",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2412146101-caja-juego-de-mesa-loteria-varios-modelos-_JM",
-   "estado": "paused",
+   "estado": "active",
    "precio": 22900,
    "stock_publicado": 99,
    "categoria_ml": "MCO1161",
@@ -14081,13 +14082,14 @@
    "user_product_id": "MCOU6119879954",
    "family_name": "Caja Juego De Mesa Loteria Varios Modelos",
    "origen": "catalogo",
-   "creado": "2026-12-02T10:55:35"
+   "creado": "2026-12-02T10:55:35",
+   "actualizado": "2026-12-03T15:03:46"
   },
   "7709976330168": {
    "listing_id": "MCO2412133541",
    "titulo": "Set De Te En Bolsa Kits De Utensilios Para Cocina",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2412133541-set-de-te-en-bolsa-kits-de-utensilios-para-cocina-_JM",
-   "estado": "paused",
+   "estado": "active",
    "precio": 18500,
    "stock_publicado": 99,
    "categoria_ml": "MCO432830",
@@ -14095,7 +14097,14 @@
    "user_product_id": "MCOU6060580095",
    "family_name": "Set De Te En Bolsa Kits De Utensilios Para Cocina",
    "origen": "catalogo",
-   "creado": "2026-12-02T10:55:37"
+   "creado": "2026-12-02T10:55:37",
+   "actualizado": "2026-12-03T15:03:48",
+   "titulo_error": {
+    "deseado": "Set de Te en Bolsa",
+    "http": 400,
+    "detalle": "{'cause': 374, 'message': 'BODY_INVALID_FIELDS', 'error': 'The field family name is invalid', 'status': 400}",
+    "fecha": "2026-12-03T15:03:53"
+   }
   }
  },
  "categorias": {
@@ -14763,7 +14772,8 @@
   "BOLSA ESTUFA CON 2 OLLAS EN ALUMINIO": "MCO1910",
   "JUEGO DE CARTAS MATEMATICAS MULTIPLICACIONES": "MCO1161",
   "CAJA JUEGO DE MESA LOTERIA VARIOS MODELOS": "MCO1161",
-  "JUEGO DE TE EN BOLSA PEQUENO": "MCO432830"
+  "JUEGO DE TE EN BOLSA PEQUENO": "MCO432830",
+  "BOLSA GATO MUSICAL Y LUCES": "MCO189402"
  },
  "dominios_cat": {},
  "categorias_version": 2,
@@ -15432,7 +15442,8 @@
   "BOLSA ESTUFA CON 2 OLLAS EN ALUMINIO": "fallback",
   "JUEGO DE CARTAS MATEMATICAS MULTIPLICACIONES": "curada",
   "CAJA JUEGO DE MESA LOTERIA VARIOS MODELOS": "curada",
-  "JUEGO DE TE EN BOLSA PEQUENO": "discovery"
+  "JUEGO DE TE EN BOLSA PEQUENO": "discovery",
+  "BOLSA GATO MUSICAL Y LUCES": "curada"
  },
  "categorias_info": {
   "MCO430205": {
@@ -37390,33 +37401,13 @@
    "actualizado": "2026-12-02T10:55:31"
   },
   "6973038368289": {
-   "http": 400,
+   "http": 403,
    "categoria": "MCO1161",
    "causas": [
-    {
-     "department": "structured-data",
-     "cause_id": 3701,
-     "type": "error",
-     "code": "item.attribute.invalid_product_identifier",
-     "references": [
-      "item.attributes"
-     ],
-     "message": "Ingresa un código universal que no hayas usado en la publicación de otra categoría."
-    }
+    "restrictions_coliving"
    ],
-   "errores": [
-    {
-     "department": "structured-data",
-     "cause_id": 3701,
-     "type": "error",
-     "code": "item.attribute.invalid_product_identifier",
-     "references": [
-      "item.attributes"
-     ],
-     "message": "Ingresa un código universal que no hayas usado en la publicación de otra categoría."
-    }
-   ],
-   "actualizado": "2026-12-02T10:55:33"
+   "errores": [],
+   "actualizado": "2026-12-03T15:03:51"
   },
   "7707353151290": {
    "http": 400,
@@ -37463,6 +37454,15 @@
    ],
    "errores": [],
    "actualizado": "2026-12-02T10:55:36"
+  },
+  "7706888845070": {
+   "http": 403,
+   "categoria": "MCO189402",
+   "causas": [
+    "restrictions_coliving"
+   ],
+   "errores": [],
+   "actualizado": "2026-12-03T15:03:52"
   }
  },
  "ignorados": [
