@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-05T20:27:57",
+ "actualizado": "2026-12-06T07:28:39",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -8555,7 +8555,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130976-carro-control-remoto-pilas-_JM",
    "estado": "active",
    "precio": 57100,
-   "stock_publicado": 51,
+   "stock_publicado": 50,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929551",
    "user_product_id": "MCOU5696040631",
@@ -8582,7 +8582,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-05T07:41:51",
+   "actualizado": "2026-12-06T07:28:24",
    "desc_sha": "be5bd2e16467",
    "titulo_error": {
     "deseado": "Carro control remoto a pilas deportivo",
