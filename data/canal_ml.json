@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-07T08:03:07",
+ "actualizado": "2026-12-08T01:58:06",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -665,7 +665,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332789409-ajedrez-madera-no-2-25cmx25cm-_JM",
    "estado": "active",
    "precio": 67300,
-   "stock_publicado": 65,
+   "stock_publicado": 63,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "01408",
    "user_product_id": "MCOU5744751326",
@@ -692,7 +692,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-05T07:41:00",
+   "actualizado": "2026-12-08T01:57:13",
    "desc_sha": "134ba2623b1c",
    "titulo_error": {
     "deseado": "Ajedrez Madera No. 2 25x25cm",
@@ -5149,14 +5149,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591127380-rompecabeza-madera-13-figuras-_JM",
    "estado": "active",
    "precio": 24400,
-   "stock_publicado": 51,
+   "stock_publicado": 50,
    "categoria_ml": "MCO457877",
    "seller_custom_field": "05273",
    "user_product_id": "MCOU5695941993",
    "family_name": "Rompecabeza Madera 13 Figuras",
    "origen": "catalogo",
    "creado": "2026-10-29T17:29:34",
-   "actualizado": "2026-12-02T10:50:58",
+   "actualizado": "2026-12-08T01:57:31",
    "desc_sha": "343ce82f3b18"
   },
   "05276": {
@@ -5209,14 +5209,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591152726-escalera-madera-grande-con-ficha-_JM",
    "estado": "active",
    "precio": 22200,
-   "stock_publicado": 86,
+   "stock_publicado": 84,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "05344",
    "user_product_id": "MCOU5745553332",
    "family_name": "Escalera Madera Grande Con Ficha",
    "origen": "catalogo",
    "creado": "2026-10-29T17:29:50",
-   "actualizado": "2026-12-05T20:27:17",
+   "actualizado": "2026-12-08T01:57:31",
    "desc_sha": "7f2cb547ac19"
   },
   "05345": {
@@ -5939,14 +5939,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116330-pista-neon-carro-pila-luz-con-numero-_JM",
    "estado": "active",
    "precio": 94300,
-   "stock_publicado": 16,
+   "stock_publicado": 13,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888805337",
    "user_product_id": "MCOU5745588390",
    "family_name": "Pista Neon Carro Pila Luz Con Numero",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:34",
-   "actualizado": "2026-12-05T07:41:25",
+   "actualizado": "2026-12-08T01:57:37",
    "desc_sha": "4096a276d028",
    "titulo_error": {
     "deseado": "Pista Neón Carro Pila Luz con Número",
@@ -6271,14 +6271,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591129226-set-tablero-fichas-magneticas-bx144-_JM",
    "estado": "active",
    "precio": 27400,
-   "stock_publicado": 38,
+   "stock_publicado": 18,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "4720250426547",
    "user_product_id": "MCOU5745597992",
    "family_name": "Set Tablero Fichas Magneticas Bx144",
    "origen": "catalogo",
    "creado": "2026-10-29T17:40:40",
-   "actualizado": "2026-12-02T10:51:35",
+   "actualizado": "2026-12-08T01:57:38",
    "desc_sha": "6fe848c8cfb5"
   },
   "4720250427810": {
@@ -6985,14 +6985,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155226-set-postre-bolsa-x2-canastas-cocina-_JM",
    "estado": "active",
    "precio": 21900,
-   "stock_publicado": 75,
+   "stock_publicado": 68,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888904237",
    "user_product_id": "MCOU5745622342",
    "family_name": "Set Postre Bolsa X2 Canastas Cocina",
    "origen": "catalogo",
    "creado": "2026-10-29T17:45:57",
-   "actualizado": "2026-12-03T15:03:15",
+   "actualizado": "2026-12-08T01:57:40",
    "desc_sha": "fba3787e5087"
   },
   "6603888904558": {
@@ -8199,14 +8199,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155874-set-de-postre-en-bolsa-_JM",
    "estado": "active",
    "precio": 30400,
-   "stock_publicado": 52,
+   "stock_publicado": 48,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888928462",
    "user_product_id": "MCOU5745648210",
    "family_name": "Set De Postre En Bolsa",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:45",
-   "actualizado": "2026-12-03T15:03:26",
+   "actualizado": "2026-12-08T01:57:46",
    "desc_sha": "7d3e616b394b"
   },
   "6603888928516": {
@@ -10457,14 +10457,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131680-torre-columna-laberinto-_JM",
    "estado": "active",
    "precio": 42900,
-   "stock_publicado": 66,
+   "stock_publicado": 63,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "7020241100607",
    "user_product_id": "MCOU5745701968",
    "family_name": "Torre Columna Laberinto",
    "origen": "catalogo",
    "creado": "2026-10-29T18:03:43",
-   "actualizado": "2026-12-05T07:42:06",
+   "actualizado": "2026-12-08T01:57:55",
    "desc_sha": "f150af0dfbc5",
    "titulo_error": {
     "deseado": "Torre Columna Laberinto Material Didáctico",
@@ -14022,7 +14022,7 @@
    "listing_id": "MCO2352283499",
    "titulo": "Tangram Magnético 7 Piezas Dinosaurio Juegos De Mesa Y",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2352283499-tangram-magnetico-7-piezas-dinosaurio-juegos-de-mesa-y-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 27400,
    "stock_publicado": 14,
    "categoria_ml": "MCO1161",
@@ -14031,7 +14031,7 @@
    "family_name": "Tangram Magnético 7 Piezas Dinosaurio Juegos De Mesa Y",
    "origen": "catalogo",
    "creado": "2026-11-06T19:23:21",
-   "actualizado": "2026-12-02T10:53:46",
+   "actualizado": "2026-12-08T01:57:57",
    "desc_sha": "57ef1013dc28"
   },
   "01252": {
