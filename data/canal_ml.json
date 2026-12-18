@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-18T05:17:48",
+ "actualizado": "2026-12-18T17:43:22",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -665,7 +665,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332789409-ajedrez-madera-no-2-25cmx25cm-_JM",
    "estado": "active",
    "precio": 67300,
-   "stock_publicado": 62,
+   "stock_publicado": 56,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "01408",
    "user_product_id": "MCOU5744751326",
@@ -692,7 +692,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-15T10:03:52",
+   "actualizado": "2026-12-18T17:42:25",
    "desc_sha": "134ba2623b1c",
    "titulo_error": {
     "deseado": "Ajedrez Madera No. 2 25x25cm",
@@ -1015,7 +1015,7 @@
    "listing_id": "MCO2332765313",
    "titulo": "Parques Grande Imanado 6-8 Jugadores 51cmx51cm",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332765313-parques-grande-imanado-6-8-jugadores-51cmx51cm-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 58100,
    "stock_publicado": 99,
    "categoria_ml": "MCO1161",
@@ -1024,7 +1024,7 @@
    "family_name": "Parques Grande Imanado 6-8 Jugadores 51cmx51cm",
    "origen": "catalogo",
    "creado": "2026-10-29T15:20:02",
-   "actualizado": "2026-12-02T10:48:41",
+   "actualizado": "2026-12-18T17:42:23",
    "desc_sha": "25d272fcc8e8",
    "titulo_error": {
     "deseado": "Juego de mesa parques imanado madera",
@@ -7586,7 +7586,7 @@
    "listing_id": "MCO4591155406",
    "titulo": "Maquina De Trenza Infantil",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155406-maquina-de-trenza-infantil-_JM",
-   "estado": "paused",
+   "estado": "active",
    "precio": 79400,
    "stock_publicado": 15,
    "categoria_ml": "MCO429209",
@@ -7595,7 +7595,7 @@
    "family_name": "Maquina De Trenza Infantil",
    "origen": "catalogo",
    "creado": "2026-10-29T17:47:52",
-   "actualizado": "2026-12-12T05:52:09",
+   "actualizado": "2026-12-18T17:42:55",
    "desc_sha": "869a5019ed85"
   },
   "6603888924457": {
@@ -8125,7 +8125,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118398-carro-control-remoto-pilas-2-colores-_JM",
    "estado": "active",
    "precio": 60100,
-   "stock_publicado": 27,
+   "stock_publicado": 43,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888928196",
    "user_product_id": "MCOU5696023239",
@@ -8152,7 +8152,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-16T05:56:35",
+   "actualizado": "2026-12-18T17:42:59",
    "desc_sha": "ae7349de5c53"
   },
   "6603888928332": {
@@ -8689,7 +8689,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131010-carro-gd-de-impulso-en-bolsa-_JM",
    "estado": "active",
    "precio": 36300,
-   "stock_publicado": 68,
+   "stock_publicado": 66,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888930229",
    "user_product_id": "MCOU5696043965",
@@ -8716,7 +8716,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-16T05:56:41",
+   "actualizado": "2026-12-18T17:43:01",
    "desc_sha": "74b29253c360",
    "titulo_error": {
     "deseado": "Carro de juguete de impulso Sky en bolsa",
@@ -8761,14 +8761,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131022-volqueta-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 161300,
-   "stock_publicado": 41,
+   "stock_publicado": 40,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888930281",
    "user_product_id": "MCOU5745661774",
    "family_name": "Volqueta Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:53",
-   "actualizado": "2026-12-18T05:17:28",
+   "actualizado": "2026-12-18T17:43:03",
    "desc_sha": "2a4a134b9340"
   },
   "6603888930298": {
@@ -8888,14 +8888,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118724-pluma-control-mediana-pilarecargable-_JM",
    "estado": "active",
    "precio": 191000,
-   "stock_publicado": 27,
+   "stock_publicado": 26,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888930984",
    "user_product_id": "MCOU5696048137",
    "family_name": "Pluma Control Mediana (pilarecargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:17",
-   "actualizado": "2026-12-18T05:17:31",
+   "actualizado": "2026-12-18T17:43:05",
    "desc_sha": "bf398b863a1d"
   },
   "6603888931011": {
@@ -8951,14 +8951,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156190-pluma-control-pequena-pila-_JM",
    "estado": "active",
    "precio": 369500,
-   "stock_publicado": 35,
+   "stock_publicado": 34,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888931523",
    "user_product_id": "MCOU5696048285",
    "family_name": "Pluma Control Pequeña (pila)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:31",
-   "actualizado": "2026-12-18T05:17:32",
+   "actualizado": "2026-12-18T17:43:06",
    "desc_sha": "5393aa7a7cf5"
   },
   "6603888931639": {
@@ -9021,14 +9021,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591143554-excavadora-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 250500,
-   "stock_publicado": 20,
+   "stock_publicado": 19,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888931936",
    "user_product_id": "MCOU5696040933",
    "family_name": "Excavadora Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:41",
-   "actualizado": "2026-12-18T05:17:33",
+   "actualizado": "2026-12-18T17:43:08",
    "desc_sha": "e68775299ac1"
   },
   "6603888932797": {
@@ -12589,14 +12589,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591145190-caja-tito-el-rico-_JM",
    "estado": "active",
    "precio": 21600,
-   "stock_publicado": 89,
+   "stock_publicado": 83,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "7707353150828",
    "user_product_id": "MCOU5745737860",
    "family_name": "Caja Tito El Rico",
    "origen": "catalogo",
    "creado": "2026-10-29T18:15:06",
-   "actualizado": "2026-12-16T05:57:12",
+   "actualizado": "2026-12-18T17:43:18",
    "desc_sha": "0c87364bed94"
   },
   "7707353150842": {
@@ -13432,14 +13432,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332972305-pop-it-dragon-ball-electronico-_JM",
    "estado": "active",
    "precio": 34800,
-   "stock_publicado": 97,
+   "stock_publicado": 95,
    "categoria_ml": "MCO432992",
    "seller_custom_field": "FOX-2260",
    "user_product_id": "MCOU5696295105",
    "family_name": "Pop It Dragon Ball Electronico",
    "origen": "catalogo",
    "creado": "2026-10-29T18:58:49",
-   "actualizado": "2026-12-15T10:05:13",
+   "actualizado": "2026-12-18T17:43:22",
    "desc_sha": "0a52dd4ac70d",
    "titulo_error": {
     "deseado": "Juego electrónico pop it Dragon Ball",
@@ -13802,14 +13802,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332923203-monopolio-juegos-de-mesa-y-cartas-jugueteria-taiwan-_JM",
    "estado": "active",
    "precio": 50500,
-   "stock_publicado": 84,
+   "stock_publicado": 99,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "03089",
    "user_product_id": "MCOU5745997186",
    "family_name": "Monopolio Juegos De Mesa Y Cartas Juguetería Taiwan",
    "origen": "catalogo",
    "creado": "2026-10-29T19:14:34",
-   "actualizado": "2026-12-12T05:51:53",
+   "actualizado": "2026-12-18T17:42:38",
    "desc_sha": "6db581a715bb",
    "titulo_error": {
     "deseado": "Monopolio Juego de Mesa",
