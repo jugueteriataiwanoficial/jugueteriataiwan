@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-19T05:07:25",
+ "actualizado": "2026-12-19T17:01:16",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -4890,7 +4890,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591126902-vajilla-tula-tradicional-_JM",
    "estado": "active",
    "precio": 34800,
-   "stock_publicado": 56,
+   "stock_publicado": 34,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "05030",
    "user_product_id": "MCOU5745537438",
@@ -4917,7 +4917,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-16T05:56:02",
+   "actualizado": "2026-12-19T17:00:33",
    "desc_sha": "6302748be340",
    "titulo_error": {
     "deseado": "Vajilla Tula Tradicional Juguete",
@@ -5939,14 +5939,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116330-pista-neon-carro-pila-luz-con-numero-_JM",
    "estado": "active",
    "precio": 94300,
-   "stock_publicado": 8,
+   "stock_publicado": 6,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888805337",
    "user_product_id": "MCOU5745588390",
    "family_name": "Pista Neon Carro Pila Luz Con Numero",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:34",
-   "actualizado": "2026-12-18T05:17:11",
+   "actualizado": "2026-12-19T17:00:39",
    "desc_sha": "4096a276d028",
    "titulo_error": {
     "deseado": "Pista Neón Carro Pila Luz con Número",
@@ -5961,14 +5961,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591153772-lavadora-ropa-accesorios-bolsa-2-colores-_JM",
    "estado": "active",
    "precio": 31800,
-   "stock_publicado": 61,
+   "stock_publicado": 2,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "2026888805368",
    "user_product_id": "MCOU5745586904",
    "family_name": "Lavadora Ropa Accesorios Bolsa 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:44",
-   "actualizado": "2026-12-19T05:06:49",
+   "actualizado": "2026-12-19T17:00:40",
    "desc_sha": "f67887bb08a4"
   },
   "2026888806587": {
@@ -5999,14 +5999,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591140962-cocina-pqn-1-modelo-cj-kitchen-set-_JM",
    "estado": "active",
    "precio": 28900,
-   "stock_publicado": 99,
+   "stock_publicado": 21,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "2026888806655",
    "user_product_id": "MCOU5745588804",
    "family_name": "Cocina Pqn 1 Modelo Cj Kitchen Set",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:57",
-   "actualizado": "2026-12-19T05:06:49",
+   "actualizado": "2026-12-19T17:00:40",
    "desc_sha": "b24dc3a86294",
    "titulo_error": {
     "deseado": "Cocina de juguete kitchen set rosa",
@@ -6776,14 +6776,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591129584-dron-control-remoto-camara-y-luces-_JM",
    "estado": "active",
    "precio": 270800,
-   "stock_publicado": 23,
+   "stock_publicado": 22,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888898918",
    "user_product_id": "MCOU5745601774",
    "family_name": "Dron Control Remoto Camara Y Luces",
    "origen": "catalogo",
    "creado": "2026-10-29T17:43:08",
-   "actualizado": "2026-12-15T10:04:25",
+   "actualizado": "2026-12-19T17:00:42",
    "desc_sha": "ed5dcac65a4d",
    "titulo_error": {
     "deseado": "Dron Control Remoto Cámara y Luces",
@@ -6953,14 +6953,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591129956-maquillaje-infantil-paleta-caja-x3-_JM",
    "estado": "active",
    "precio": 50500,
-   "stock_publicado": 10,
+   "stock_publicado": 12,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888903667",
    "user_product_id": "MCOU5745624030",
    "family_name": "Maquillaje Infantil Paleta Caja X3",
    "origen": "catalogo",
    "creado": "2026-10-29T17:45:49",
-   "actualizado": "2026-12-16T05:56:17",
+   "actualizado": "2026-12-19T17:00:43",
    "desc_sha": "4b41ce5e13a6"
   },
   "6603888903940": {
@@ -7296,14 +7296,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155270-tortuga-didactica-_JM",
    "estado": "active",
    "precio": 24400,
-   "stock_publicado": 68,
+   "stock_publicado": 65,
    "categoria_ml": "MCO418879",
    "seller_custom_field": "6603888922743",
    "user_product_id": "MCOU5745623136",
    "family_name": "Tortuga Didactica",
    "origen": "catalogo",
    "creado": "2026-10-29T17:46:54",
-   "actualizado": "2026-12-16T21:02:01",
+   "actualizado": "2026-12-19T17:00:45",
    "desc_sha": "c1af03088d39",
    "titulo_error": {
     "deseado": "Tortuga Didáctica Material Didáctico",
@@ -7399,14 +7399,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591142552-carro-giratorio-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 205900,
-   "stock_publicado": 34,
+   "stock_publicado": 33,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888923214",
    "user_product_id": "MCOU5745625304",
    "family_name": "Carro Giratorio Control Remoto ((pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:47:15",
-   "actualizado": "2026-12-16T21:02:03",
+   "actualizado": "2026-12-19T17:00:47",
    "desc_sha": "397d3c732083"
   },
   "6603888923306": {
@@ -7415,14 +7415,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591142562-carro-control-remoto-pilas-3-colores-_JM",
    "estado": "active",
    "precio": 42300,
-   "stock_publicado": 99,
+   "stock_publicado": 93,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888923306",
    "user_product_id": "MCOU5696002619",
    "family_name": "Carro Control Remoto (pilas) 3 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:47:21",
-   "actualizado": "2026-12-02T10:52:11",
+   "actualizado": "2026-12-19T17:00:47",
    "desc_sha": "354376d3e412",
    "titulo_error": {
     "deseado": "Carro control remoto Fircf escala 1:24",
@@ -7649,7 +7649,7 @@
    "listing_id": "MCO4591155654",
    "titulo": "Excavadora En Bolsa",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155654-excavadora-en-bolsa-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 24400,
    "stock_publicado": 34,
    "categoria_ml": "MCO433685",
@@ -7658,7 +7658,7 @@
    "family_name": "Excavadora En Bolsa",
    "origen": "catalogo",
    "creado": "2026-10-29T17:50:48",
-   "actualizado": "2026-12-19T05:06:57",
+   "actualizado": "2026-12-19T17:00:49",
    "desc_sha": "83439f32a8fe",
    "titulo_error": {
     "deseado": "Excavadora de juguete Cartoon Truck",
@@ -8125,7 +8125,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118398-carro-control-remoto-pilas-2-colores-_JM",
    "estado": "active",
    "precio": 60100,
-   "stock_publicado": 43,
+   "stock_publicado": 31,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888928196",
    "user_product_id": "MCOU5696023239",
@@ -8152,7 +8152,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-18T17:42:59",
+   "actualizado": "2026-12-19T17:00:52",
    "desc_sha": "ae7349de5c53"
   },
   "6603888928332": {
@@ -8215,14 +8215,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591155876-set-doctora-infantil-en-maleta-2-colores-_JM",
    "estado": "active",
    "precio": 27400,
-   "stock_publicado": 31,
+   "stock_publicado": 15,
    "categoria_ml": "MCO352340",
    "seller_custom_field": "6603888928516",
    "user_product_id": "MCOU5696031115",
    "family_name": "Set Doctora Infantil En Maleta 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:49",
-   "actualizado": "2026-12-19T05:07:00",
+   "actualizado": "2026-12-19T17:00:52",
    "desc_sha": "8a01a57c4a00",
    "titulo_error": {
     "deseado": "Set de doctor infantil en maleta rosa",
@@ -8237,14 +8237,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591143152-set-doctor-infantil-en-maleta-dos-colores-_JM",
    "estado": "active",
    "precio": 25900,
-   "stock_publicado": 99,
+   "stock_publicado": 77,
    "categoria_ml": "MCO352340",
    "seller_custom_field": "6603888928523",
    "user_product_id": "MCOU5696031159",
    "family_name": "Set Doctor Infantil En Maleta Dos Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:53",
-   "actualizado": "2026-12-19T05:07:01",
+   "actualizado": "2026-12-19T17:00:53",
    "desc_sha": "396e7a7a32fc",
    "titulo_error": {
     "deseado": "Set doctor infantil en maleta azul",
@@ -8761,14 +8761,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131022-volqueta-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 161300,
-   "stock_publicado": 39,
+   "stock_publicado": 37,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888930281",
    "user_product_id": "MCOU5745661774",
    "family_name": "Volqueta Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:53",
-   "actualizado": "2026-12-19T05:07:05",
+   "actualizado": "2026-12-19T17:00:56",
    "desc_sha": "2a4a134b9340"
   },
   "6603888930298": {
@@ -9083,7 +9083,7 @@
    "listing_id": "MCO4591118764",
    "titulo": "Carro Friccion X 6 Pcs",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118764-carro-friccion-x-6-pcs-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 42300,
    "stock_publicado": 35,
    "categoria_ml": "MCO433685",
@@ -9092,7 +9092,7 @@
    "family_name": "Carro Friccion X 6 Pcs",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:54",
-   "actualizado": "2026-12-17T17:55:34",
+   "actualizado": "2026-12-19T17:00:59",
    "desc_sha": "a3a97647c991",
    "titulo_error": {
     "deseado": "Carro Friccion x6 piezas",
@@ -9107,14 +9107,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118772-cabeza-de-peinado-con-accesorios-_JM",
    "estado": "active",
    "precio": 39300,
-   "stock_publicado": 99,
+   "stock_publicado": 34,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6900202605680",
    "user_product_id": "MCOU5696048589",
    "family_name": "Cabeza De Peinado Con Accesorios",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:58",
-   "actualizado": "2026-12-19T05:07:08",
+   "actualizado": "2026-12-19T17:01:00",
    "desc_sha": "130aa54b8e9c",
    "titulo_error": {
     "deseado": "Cabeza de peinado Styling head con accesorios",
@@ -9340,14 +9340,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156392-4-columnas-figuras-geometricas-con-martillo-sleeve-column-_JM",
    "estado": "active",
    "precio": 50500,
-   "stock_publicado": 49,
+   "stock_publicado": 48,
    "categoria_ml": "MCO457877",
    "seller_custom_field": "6920225108333",
    "user_product_id": "MCOU5745675470",
    "family_name": "4 Columnas Figuras Geometricas Con Martillo Sleeve Column",
    "origen": "catalogo",
    "creado": "2026-10-29T17:59:02",
-   "actualizado": "2026-12-18T05:17:35",
+   "actualizado": "2026-12-19T17:01:01",
    "desc_sha": "d52477256fda"
   },
   "6920225108432": {
@@ -14150,6 +14150,34 @@
    "origen": "catalogo",
    "creado": "2026-12-12T05:52:37",
    "actualizado": "2026-12-13T04:22:45"
+  },
+  "01014": {
+   "listing_id": "MCO4760798432",
+   "titulo": "Kadogemo Grande Madera 20cm*20cm Cartas Didácticas",
+   "permalink": "http://articulo.mercadolibre.com.co/MCO-4760798432-kadogemo-grande-madera-20cm20cm-cartas-didacticas-_JM",
+   "estado": "paused",
+   "precio": 42900,
+   "stock_publicado": 95,
+   "categoria_ml": "MCO433049",
+   "seller_custom_field": "01014",
+   "user_product_id": "MCOU6443877628",
+   "family_name": "Kadogemo Grande Madera 20cm*20cm Cartas Didácticas",
+   "origen": "catalogo",
+   "creado": "2026-12-19T17:01:13"
+  },
+  "6603888922606": {
+   "listing_id": "MCO4760387256",
+   "titulo": "Abeja Luz Y Sonido (pilas) Robots De Juguete",
+   "permalink": "http://articulo.mercadolibre.com.co/MCO-4760387256-abeja-luz-y-sonido-pilas-robots-de-juguete-_JM",
+   "estado": "paused",
+   "precio": 49700,
+   "stock_publicado": 99,
+   "categoria_ml": "MCO435647",
+   "seller_custom_field": "6603888922606",
+   "user_product_id": "MCOU6377135533",
+   "family_name": "Abeja Luz Y Sonido (pilas) Robots De Juguete",
+   "origen": "catalogo",
+   "creado": "2026-12-19T17:01:15"
   }
  },
  "categorias": {
@@ -14819,7 +14847,9 @@
   "CAJA JUEGO DE MESA LOTERIA VARIOS MODELOS": "MCO1161",
   "JUEGO DE TE EN BOLSA PEQUENO": "MCO432830",
   "BOLSA GATO MUSICAL Y LUCES": "MCO189402",
-  "JUEGO DE VAJILLA X 12PCS BOLSA FUNNY KITCHEN": "MCO1910"
+  "JUEGO DE VAJILLA X 12PCS BOLSA FUNNY KITCHEN": "MCO1910",
+  "KADOGEMO GRANDE MADERA 20CM*20CM": "MCO433049",
+  "ABEJA LUZ Y SONIDO (PILAS)": "MCO435647"
  },
  "dominios_cat": {},
  "categorias_version": 2,
@@ -15490,7 +15520,9 @@
   "CAJA JUEGO DE MESA LOTERIA VARIOS MODELOS": "curada",
   "JUEGO DE TE EN BOLSA PEQUENO": "discovery",
   "BOLSA GATO MUSICAL Y LUCES": "curada",
-  "JUEGO DE VAJILLA X 12PCS BOLSA FUNNY KITCHEN": "curada"
+  "JUEGO DE VAJILLA X 12PCS BOLSA FUNNY KITCHEN": "curada",
+  "KADOGEMO GRANDE MADERA 20CM*20CM": "curada",
+  "ABEJA LUZ Y SONIDO (PILAS)": "discovery"
  },
  "categorias_info": {
   "MCO430205": {
@@ -17709,6 +17741,13 @@
    "categoria": "MCO441482",
    "nombre": "Cantimploras",
    "dominio": "MCO-CANTEENS",
+   "listing_allowed": true,
+   "max_titulo": 60
+  },
+  "MCO435647": {
+   "categoria": "MCO435647",
+   "nombre": "Robots de Juguete",
+   "dominio": "MCO-TOY_ROBOTS",
    "listing_allowed": true,
    "max_titulo": 60
   }
@@ -37546,6 +37585,42 @@
    ],
    "errores": [],
    "actualizado": "2026-12-12T05:52:36"
+  },
+  "01014": {
+   "http": 400,
+   "categoria": "MCO433049",
+   "causas": [
+    {
+     "department": "shipping",
+     "cause_id": 4053,
+     "type": "warning",
+     "code": "shipping.lost_me1_by_user",
+     "references": [
+      "user.shipping_preferences.modes"
+     ],
+     "message": "User has not mode me1"
+    }
+   ],
+   "errores": [],
+   "actualizado": "2026-12-19T17:01:12"
+  },
+  "6603888922606": {
+   "http": 400,
+   "categoria": "MCO435647",
+   "causas": [
+    {
+     "department": "shipping",
+     "cause_id": 4053,
+     "type": "warning",
+     "code": "shipping.lost_me1_by_user",
+     "references": [
+      "user.shipping_preferences.modes"
+     ],
+     "message": "User has not mode me1"
+    }
+   ],
+   "errores": [],
+   "actualizado": "2026-12-19T17:01:15"
   }
  },
  "ignorados": [
