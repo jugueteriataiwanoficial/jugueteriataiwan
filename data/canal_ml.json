@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-19T17:01:16",
+ "actualizado": "2026-12-20T04:56:55",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -1533,14 +1533,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332790115-caja-juguete-volqueta-con-luz-y-sonido-truck-engineering-_JM",
    "estado": "active",
    "precio": 65800,
-   "stock_publicado": 61,
+   "stock_publicado": 60,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "01452",
    "user_product_id": "MCOU5695132661",
    "family_name": "Caja Juguete Volqueta Con Luz Y Sonido Truck Engineering",
    "origen": "catalogo",
    "creado": "2026-10-29T15:22:12",
-   "actualizado": "2026-12-16T05:55:39",
+   "actualizado": "2026-12-20T04:55:58",
    "desc_sha": "f896879ee420"
   },
   "01476": {
@@ -5043,7 +5043,7 @@
    "listing_id": "MCO4591152658",
    "titulo": "Domino Saspiado Pequeño",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591152658-domino-saspiado-pequeno-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 30400,
    "stock_publicado": 63,
    "categoria_ml": "MCO1161",
@@ -5052,7 +5052,7 @@
    "family_name": "Domino Saspiado Pequeño",
    "origen": "catalogo",
    "creado": "2026-10-29T17:29:06",
-   "actualizado": "2026-12-19T05:06:41",
+   "actualizado": "2026-12-20T04:56:17",
    "desc_sha": "d449a42be1b7",
    "titulo_error": {
     "deseado": "Dominó Saspiado Pequeño Juego de Mesa",
@@ -5959,7 +5959,7 @@
    "listing_id": "MCO4591153772",
    "titulo": "Lavadora Ropa Accesorios Bolsa 2 Colores",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591153772-lavadora-ropa-accesorios-bolsa-2-colores-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 31800,
    "stock_publicado": 2,
    "categoria_ml": "MCO1910",
@@ -5968,7 +5968,7 @@
    "family_name": "Lavadora Ropa Accesorios Bolsa 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:44",
-   "actualizado": "2026-12-19T17:00:40",
+   "actualizado": "2026-12-20T04:56:23",
    "desc_sha": "f67887bb08a4"
   },
   "2026888806587": {
@@ -6776,14 +6776,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591129584-dron-control-remoto-camara-y-luces-_JM",
    "estado": "active",
    "precio": 270800,
-   "stock_publicado": 22,
+   "stock_publicado": 21,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888898918",
    "user_product_id": "MCOU5745601774",
    "family_name": "Dron Control Remoto Camara Y Luces",
    "origen": "catalogo",
    "creado": "2026-10-29T17:43:08",
-   "actualizado": "2026-12-19T17:00:42",
+   "actualizado": "2026-12-20T04:56:24",
    "desc_sha": "ed5dcac65a4d",
    "titulo_error": {
     "deseado": "Dron Control Remoto Cámara y Luces",
@@ -8027,14 +8027,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118340-set-maquillaje-caja-_JM",
    "estado": "active",
    "precio": 37800,
-   "stock_publicado": 37,
+   "stock_publicado": 36,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888927021",
    "user_product_id": "MCOU5696026531",
    "family_name": "Set Maquillaje Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:14",
-   "actualizado": "2026-12-16T05:56:33",
+   "actualizado": "2026-12-20T04:56:31",
    "desc_sha": "782f8fb06db0",
    "titulo_error": {
     "deseado": "Set Maquillaje Caja Juguete",
@@ -8125,7 +8125,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118398-carro-control-remoto-pilas-2-colores-_JM",
    "estado": "active",
    "precio": 60100,
-   "stock_publicado": 31,
+   "stock_publicado": 30,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888928196",
    "user_product_id": "MCOU5696023239",
@@ -8152,7 +8152,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-19T17:00:52",
+   "actualizado": "2026-12-20T04:56:33",
    "desc_sha": "ae7349de5c53"
   },
   "6603888928332": {
@@ -8866,14 +8866,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156180-casa-muneca-armable-x-157pcs-_JM",
    "estado": "active",
    "precio": 384400,
-   "stock_publicado": 11,
+   "stock_publicado": 10,
    "categoria_ml": "MCO176632",
    "seller_custom_field": "6603888930649",
    "user_product_id": "MCOU5696048089",
    "family_name": "Casa Muñeca Armable X 157pcs",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:14",
-   "actualizado": "2026-12-16T05:56:45",
+   "actualizado": "2026-12-20T04:56:38",
    "desc_sha": "570724c3ada0",
    "titulo_error": {
     "deseado": "Casa Muñeca Armable x157 piezas",
@@ -8983,14 +8983,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591143546-set-de-belleza-con-accesorios-en-caja-_JM",
    "estado": "active",
    "precio": 161300,
-   "stock_publicado": 33,
+   "stock_publicado": 32,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888931738",
    "user_product_id": "MCOU5696041577",
    "family_name": "Set De Belleza Con Accesorios En Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:36",
-   "actualizado": "2026-12-16T05:56:48",
+   "actualizado": "2026-12-20T04:56:41",
    "desc_sha": "a0603c1c84d1"
   },
   "6603888931882": {
@@ -13006,7 +13006,7 @@
    "listing_id": "MCO4591158108",
    "titulo": "Set Cubiertos",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591158108-set-cubiertos-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 25100,
    "stock_publicado": 21,
    "categoria_ml": "MCO1910",
@@ -13015,7 +13015,7 @@
    "family_name": "Set Cubiertos",
    "origen": "catalogo",
    "creado": "2026-10-29T18:16:08",
-   "actualizado": "2026-12-18T05:17:45",
+   "actualizado": "2026-12-20T04:56:51",
    "desc_sha": "4e42b5628495",
    "titulo_error": {
     "deseado": "Set Cubiertos Juguete",
@@ -13800,7 +13800,7 @@
    "listing_id": "MCO2332923203",
    "titulo": "Monopolio Juegos De Mesa Y Cartas Juguetería Taiwan",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332923203-monopolio-juegos-de-mesa-y-cartas-jugueteria-taiwan-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 50500,
    "stock_publicado": 99,
    "categoria_ml": "MCO1161",
@@ -13809,7 +13809,7 @@
    "family_name": "Monopolio Juegos De Mesa Y Cartas Juguetería Taiwan",
    "origen": "catalogo",
    "creado": "2026-10-29T19:14:34",
-   "actualizado": "2026-12-18T17:42:38",
+   "actualizado": "2026-12-20T04:56:11",
    "desc_sha": "6db581a715bb",
    "titulo_error": {
     "deseado": "Monopolio Juego de Mesa",
@@ -13970,14 +13970,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332949543-set-de-herramientas-negra-pilas-kits-de-herramientas-_JM",
    "estado": "active",
    "precio": 95800,
-   "stock_publicado": 21,
+   "stock_publicado": 20,
    "categoria_ml": "MCO432838",
    "seller_custom_field": "6603888931462",
    "user_product_id": "MCOU5696398559",
    "family_name": "Set De Herramientas Negra (pilas) Kits De Herramientas",
    "origen": "catalogo",
    "creado": "2026-10-29T19:19:26",
-   "actualizado": "2026-12-05T07:41:59",
+   "actualizado": "2026-12-20T04:56:40",
    "desc_sha": "7a54d8899a79",
    "titulo_error": {
     "deseado": "Set de Herramientas Negra (pilas)",
@@ -14155,7 +14155,7 @@
    "listing_id": "MCO4760798432",
    "titulo": "Kadogemo Grande Madera 20cm*20cm Cartas Didácticas",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4760798432-kadogemo-grande-madera-20cm20cm-cartas-didacticas-_JM",
-   "estado": "paused",
+   "estado": "active",
    "precio": 42900,
    "stock_publicado": 95,
    "categoria_ml": "MCO433049",
@@ -14163,13 +14163,14 @@
    "user_product_id": "MCOU6443877628",
    "family_name": "Kadogemo Grande Madera 20cm*20cm Cartas Didácticas",
    "origen": "catalogo",
-   "creado": "2026-12-19T17:01:13"
+   "creado": "2026-12-19T17:01:13",
+   "actualizado": "2026-12-20T04:55:55"
   },
   "6603888922606": {
    "listing_id": "MCO4760387256",
    "titulo": "Abeja Luz Y Sonido (pilas) Robots De Juguete",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4760387256-abeja-luz-y-sonido-pilas-robots-de-juguete-_JM",
-   "estado": "paused",
+   "estado": "active",
    "precio": 49700,
    "stock_publicado": 99,
    "categoria_ml": "MCO435647",
@@ -14177,7 +14178,8 @@
    "user_product_id": "MCOU6377135533",
    "family_name": "Abeja Luz Y Sonido (pilas) Robots De Juguete",
    "origen": "catalogo",
-   "creado": "2026-12-19T17:01:15"
+   "creado": "2026-12-19T17:01:15",
+   "actualizado": "2026-12-20T04:56:27"
   }
  },
  "categorias": {
