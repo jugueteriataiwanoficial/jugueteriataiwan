@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-20T17:19:20",
+ "actualizado": "2026-12-21T05:35:11",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -5939,14 +5939,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116330-pista-neon-carro-pila-luz-con-numero-_JM",
    "estado": "active",
    "precio": 94300,
-   "stock_publicado": 6,
+   "stock_publicado": 5,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "2026888805337",
    "user_product_id": "MCOU5745588390",
    "family_name": "Pista Neon Carro Pila Luz Con Numero",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:34",
-   "actualizado": "2026-12-19T17:00:39",
+   "actualizado": "2026-12-21T05:34:44",
    "desc_sha": "4096a276d028",
    "titulo_error": {
     "deseado": "Pista Neón Carro Pila Luz con Número",
@@ -8027,14 +8027,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118340-set-maquillaje-caja-_JM",
    "estado": "active",
    "precio": 37800,
-   "stock_publicado": 36,
+   "stock_publicado": 35,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888927021",
    "user_product_id": "MCOU5696026531",
    "family_name": "Set Maquillaje Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:14",
-   "actualizado": "2026-12-20T04:56:31",
+   "actualizado": "2026-12-21T05:34:51",
    "desc_sha": "782f8fb06db0",
    "titulo_error": {
     "deseado": "Set Maquillaje Caja Juguete",
@@ -8125,7 +8125,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118398-carro-control-remoto-pilas-2-colores-_JM",
    "estado": "active",
    "precio": 60100,
-   "stock_publicado": 30,
+   "stock_publicado": 28,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888928196",
    "user_product_id": "MCOU5696023239",
@@ -8152,7 +8152,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-20T04:56:33",
+   "actualizado": "2026-12-21T05:34:52",
    "desc_sha": "ae7349de5c53"
   },
   "6603888928332": {
@@ -8458,14 +8458,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130742-carro-monster-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 176100,
-   "stock_publicado": 36,
+   "stock_publicado": 33,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929063",
    "user_product_id": "MCOU5696023923",
    "family_name": "Carro Monster Control Remoto Pila Recargable",
    "origen": "catalogo",
    "creado": "2026-10-29T17:53:15",
-   "actualizado": "2026-12-16T05:56:39",
+   "actualizado": "2026-12-21T05:34:53",
    "desc_sha": "1cd241befc9a"
   },
   "6603888929247": {
@@ -8919,14 +8919,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118730-bus-con-luz-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 101800,
-   "stock_publicado": 36,
+   "stock_publicado": 35,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888931059",
    "user_product_id": "MCOU5696048161",
    "family_name": "Bus Con Luz Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:22",
-   "actualizado": "2026-12-20T17:19:07",
+   "actualizado": "2026-12-21T05:34:58",
    "desc_sha": "f351e28d54ee"
   },
   "6603888931134": {
@@ -9151,14 +9151,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156236-casa-armable-con-accesorios-_JM",
    "estado": "active",
    "precio": 161300,
-   "stock_publicado": 23,
+   "stock_publicado": 22,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6903656255678",
    "user_product_id": "MCOU5696048661",
    "family_name": "Casa Armable Con Accesorios",
    "origen": "catalogo",
    "creado": "2026-10-29T17:57:03",
-   "actualizado": "2026-12-16T05:56:51",
+   "actualizado": "2026-12-21T05:34:59",
    "desc_sha": "b94a34037580"
   },
   "6905112060161": {
