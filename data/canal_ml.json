@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-21T21:04:08",
+ "actualizado": "2026-12-22T06:41:49",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -8027,14 +8027,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118340-set-maquillaje-caja-_JM",
    "estado": "active",
    "precio": 37800,
-   "stock_publicado": 35,
+   "stock_publicado": 34,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888927021",
    "user_product_id": "MCOU5696026531",
    "family_name": "Set Maquillaje Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T17:52:14",
-   "actualizado": "2026-12-21T05:34:51",
+   "actualizado": "2026-12-22T06:41:30",
    "desc_sha": "782f8fb06db0",
    "titulo_error": {
     "deseado": "Set Maquillaje Caja Juguete",
@@ -8761,14 +8761,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131022-volqueta-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 161300,
-   "stock_publicado": 37,
+   "stock_publicado": 36,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888930281",
    "user_product_id": "MCOU5745661774",
    "family_name": "Volqueta Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:55:53",
-   "actualizado": "2026-12-19T17:00:56",
+   "actualizado": "2026-12-22T06:41:34",
    "desc_sha": "2a4a134b9340"
   },
   "6603888930298": {
@@ -9338,7 +9338,7 @@
    "listing_id": "MCO4591156392",
    "titulo": "4 Columnas Figuras Geometricas Con Martillo Sleeve Column",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591156392-4-columnas-figuras-geometricas-con-martillo-sleeve-column-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 50500,
    "stock_publicado": 48,
    "categoria_ml": "MCO457877",
@@ -9347,7 +9347,7 @@
    "family_name": "4 Columnas Figuras Geometricas Con Martillo Sleeve Column",
    "origen": "catalogo",
    "creado": "2026-10-29T17:59:02",
-   "actualizado": "2026-12-19T17:01:01",
+   "actualizado": "2026-12-22T06:41:38",
    "desc_sha": "d52477256fda"
   },
   "6920225108432": {
