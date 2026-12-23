@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-22T19:17:51",
+ "actualizado": "2026-12-23T05:59:20",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -1221,7 +1221,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332803027-ajedrez-madera-no-5-45cmx45cm-_JM",
    "estado": "active",
    "precio": 100600,
-   "stock_publicado": 86,
+   "stock_publicado": 83,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "01411",
    "user_product_id": "MCOU5744856532",
@@ -1248,7 +1248,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-21T21:03:06",
+   "actualizado": "2026-12-23T05:57:44",
    "desc_sha": "66ad069b3e32",
    "titulo_error": {
     "deseado": "Ajedrez Madera No. 5 45x45cm",
@@ -5655,7 +5655,7 @@
    "listing_id": "MCO4591128190",
    "titulo": "Cocina Integral Lavaplatos",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591128190-cocina-integral-lavaplatos-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 82000,
    "stock_publicado": 21,
    "categoria_ml": "MCO1910",
@@ -5664,7 +5664,7 @@
    "family_name": "Cocina Integral Lavaplatos",
    "origen": "catalogo",
    "creado": "2026-10-29T17:35:03",
-   "actualizado": "2026-10-29T17:38:59",
+   "actualizado": "2026-12-23T05:58:41",
    "desc_sha": "a0ca73665b81",
    "titulo_error": {
     "deseado": "Cocina Integral Lavaplatos Juguete",
@@ -9021,14 +9021,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591143554-excavadora-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 250500,
-   "stock_publicado": 18,
+   "stock_publicado": 17,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888931936",
    "user_product_id": "MCOU5696040933",
    "family_name": "Excavadora Control Remoto (pila Recargable)",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:41",
-   "actualizado": "2026-12-22T19:17:35",
+   "actualizado": "2026-12-23T05:58:56",
    "desc_sha": "e68775299ac1"
   },
   "6603888932797": {
@@ -12817,14 +12817,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591145276-domino-doble-9-caja-metalica-_JM",
    "estado": "active",
    "precio": 58100,
-   "stock_publicado": 65,
+   "stock_publicado": 64,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "7709431663404",
    "user_product_id": "MCOU5696124811",
    "family_name": "Domino Doble 9 Caja Metalica",
    "origen": "catalogo",
    "creado": "2026-10-29T18:15:40",
-   "actualizado": "2026-12-08T23:32:10",
+   "actualizado": "2026-12-23T05:59:11",
    "desc_sha": "5e74caea150d",
    "titulo_error": {
     "deseado": "Dominó Doble 9 Caja Metálica",
@@ -12881,7 +12881,7 @@
    "listing_id": "MCO4591120462",
    "titulo": "Set Cocina Pocillos En Bolsa",
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591120462-set-cocina-pocillos-en-bolsa-_JM",
-   "estado": "active",
+   "estado": "paused",
    "precio": 18500,
    "stock_publicado": 78,
    "categoria_ml": "MCO1910",
@@ -12890,7 +12890,7 @@
    "family_name": "Set Cocina Pocillos En Bolsa",
    "origen": "catalogo",
    "creado": "2026-10-29T18:15:50",
-   "actualizado": "2026-12-22T19:17:46",
+   "actualizado": "2026-12-23T05:59:11",
    "desc_sha": "e00b69286da5",
    "titulo_error": {
     "deseado": "Set de cocina Teatime plástico en bolsa",
