@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-24T06:00:21",
+ "actualizado": "2026-12-24T18:43:43",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -1263,7 +1263,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332803031-ajedrez-madera-no-6-58cmx58cm-_JM",
    "estado": "active",
    "precio": 179600,
-   "stock_publicado": 90,
+   "stock_publicado": 99,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "01412",
    "user_product_id": "MCOU5695262521",
@@ -1290,7 +1290,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-02T10:48:56",
+   "actualizado": "2026-12-24T18:42:52",
    "desc_sha": "950f5db8ac08",
    "titulo_error": {
     "deseado": "Ajedrez Madera No. 6 58x58cm",
@@ -5977,14 +5977,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591116394-muneca-pila-luz-sonido-cj-alice-princess-_JM",
    "estado": "active",
    "precio": 60100,
-   "stock_publicado": 40,
+   "stock_publicado": 37,
    "categoria_ml": "MCO176611",
    "seller_custom_field": "2026888806587",
    "user_product_id": "MCOU5745588728",
    "family_name": "Muñeca Pila Luz Sonido Cj Alice Princess",
    "origen": "catalogo",
    "creado": "2026-10-29T17:36:51",
-   "actualizado": "2026-12-23T18:58:49",
+   "actualizado": "2026-12-24T18:43:16",
    "desc_sha": "b28ca92489a4",
    "titulo_error": {
     "deseado": "Muñeca Pila Luz Sonido Caja Alice Princess",
@@ -8442,14 +8442,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591118464-set-de-maquillaje-en-caja-_JM",
    "estado": "active",
    "precio": 48200,
-   "stock_publicado": 28,
+   "stock_publicado": 27,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "6603888928899",
    "user_product_id": "MCOU5696031531",
    "family_name": "Set De Maquillaje En Caja",
    "origen": "catalogo",
    "creado": "2026-10-29T17:53:12",
-   "actualizado": "2026-12-23T18:59:00",
+   "actualizado": "2026-12-24T18:43:25",
    "desc_sha": "984f95a10011"
   },
   "6603888929063": {
