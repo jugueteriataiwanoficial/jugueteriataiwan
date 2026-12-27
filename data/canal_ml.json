@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-26T17:40:25",
+ "actualizado": "2026-12-27T05:41:39",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -8458,14 +8458,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591130742-carro-monster-control-remoto-pila-recargable-_JM",
    "estado": "active",
    "precio": 176100,
-   "stock_publicado": 31,
+   "stock_publicado": 30,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888929063",
    "user_product_id": "MCOU5696023923",
    "family_name": "Carro Monster Control Remoto Pila Recargable",
    "origen": "catalogo",
    "creado": "2026-10-29T17:53:15",
-   "actualizado": "2026-12-26T17:40:02",
+   "actualizado": "2026-12-27T05:41:19",
    "desc_sha": "1cd241befc9a"
   },
   "6603888929247": {
@@ -9037,14 +9037,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131070-carro-echa-humo-control-remoto-pila-recargable-2-colores-_JM",
    "estado": "active",
    "precio": 146400,
-   "stock_publicado": 25,
+   "stock_publicado": 24,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888932797",
    "user_product_id": "MCOU5745659882",
    "family_name": "Carro Echa Humo Control Remoto (pila Recargable) 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:44",
-   "actualizado": "2026-12-26T17:40:09",
+   "actualizado": "2026-12-27T05:41:25",
    "desc_sha": "d04fc121952d"
   },
   "6603888933329": {
@@ -12605,14 +12605,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591145206-caja-megapolio-_JM",
    "estado": "active",
    "precio": 21600,
-   "stock_publicado": 87,
+   "stock_publicado": 84,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "7707353150842",
    "user_product_id": "MCOU5696127965",
    "family_name": "Caja Megapolio",
    "origen": "catalogo",
    "creado": "2026-10-29T18:15:11",
-   "actualizado": "2026-12-15T10:05:07",
+   "actualizado": "2026-12-27T05:41:35",
    "desc_sha": "2284a718eece",
    "titulo_error": {
     "deseado": "Caja Megapolio Juego de Mesa",
