@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-28T06:22:41",
+ "actualizado": "2026-12-28T22:25:28",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -665,7 +665,7 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332789409-ajedrez-madera-no-2-25cmx25cm-_JM",
    "estado": "active",
    "precio": 67300,
-   "stock_publicado": 44,
+   "stock_publicado": 43,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "01408",
    "user_product_id": "MCOU5744751326",
@@ -692,7 +692,7 @@
      "status": 400
     }
    },
-   "actualizado": "2026-12-23T18:58:24",
+   "actualizado": "2026-12-28T22:24:37",
    "desc_sha": "134ba2623b1c",
    "titulo_error": {
     "deseado": "Ajedrez Madera No. 2 25x25cm",
@@ -5209,14 +5209,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591152726-escalera-madera-grande-con-ficha-_JM",
    "estado": "active",
    "precio": 22200,
-   "stock_publicado": 66,
+   "stock_publicado": 63,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "05344",
    "user_product_id": "MCOU5745553332",
    "family_name": "Escalera Madera Grande Con Ficha",
    "origen": "catalogo",
    "creado": "2026-10-29T17:29:50",
-   "actualizado": "2026-12-19T05:06:41",
+   "actualizado": "2026-12-28T22:24:56",
    "desc_sha": "7f2cb547ac19"
   },
   "05345": {
@@ -9037,14 +9037,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591131070-carro-echa-humo-control-remoto-pila-recargable-2-colores-_JM",
    "estado": "active",
    "precio": 146400,
-   "stock_publicado": 24,
+   "stock_publicado": 23,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "6603888932797",
    "user_product_id": "MCOU5745659882",
    "family_name": "Carro Echa Humo Control Remoto (pila Recargable) 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T17:56:44",
-   "actualizado": "2026-12-27T05:41:25",
+   "actualizado": "2026-12-28T22:25:15",
    "desc_sha": "d04fc121952d"
   },
   "6603888933329": {
@@ -13720,14 +13720,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-2332947133-tablero-magico-pera-x-2-colores-_JM",
    "estado": "active",
    "precio": 21400,
-   "stock_publicado": 87,
+   "stock_publicado": 85,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "PTQ1458",
    "user_product_id": "MCOU5745922928",
    "family_name": "Tablero Magico Pera X 2 Colores",
    "origen": "catalogo",
    "creado": "2026-10-29T18:59:38",
-   "actualizado": "2026-12-22T19:17:51",
+   "actualizado": "2026-12-28T22:25:28",
    "desc_sha": "44f624a554c8",
    "titulo_error": {
     "deseado": "Tablero Magico Pera x2 Colores",
