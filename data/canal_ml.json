@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "MCO",
- "actualizado": "2026-12-29T19:56:02",
+ "actualizado": "2026-12-30T06:18:31",
  "listings": {
   "001309": {
    "listing_id": "MCO2332448697",
@@ -3787,14 +3787,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591137056-moto-deportiva-metalico-_JM",
    "estado": "active",
    "precio": 42300,
-   "stock_publicado": 15,
+   "stock_publicado": 14,
    "categoria_ml": "MCO433685",
    "seller_custom_field": "04355",
    "user_product_id": "MCOU5745457988",
    "family_name": "Moto Deportiva Metalico",
    "origen": "catalogo",
    "creado": "2026-10-29T17:08:07",
-   "actualizado": "2026-12-16T21:01:43",
+   "actualizado": "2026-12-30T06:17:53",
    "desc_sha": "22200cf80961",
    "titulo_error": {
     "deseado": "Moto Deportiva Metálico Juguete",
@@ -5225,14 +5225,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591139878-parques-4-puestos-madera-sin-borde-con-ficha-_JM",
    "estado": "active",
    "precio": 20700,
-   "stock_publicado": 94,
+   "stock_publicado": 64,
    "categoria_ml": "MCO433049",
    "seller_custom_field": "05345",
    "user_product_id": "MCOU5695942345",
    "family_name": "Parques 4 Puestos Madera Sin Borde Con Ficha",
    "origen": "catalogo",
    "creado": "2026-10-29T17:29:54",
-   "actualizado": "2026-12-19T05:06:42",
+   "actualizado": "2026-12-30T06:17:56",
    "desc_sha": "499817831e92"
   },
   "05346": {
@@ -12034,14 +12034,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591157460-set-arqueologia-caja-grande-_JM",
    "estado": "active",
    "precio": 58100,
-   "stock_publicado": 10,
+   "stock_publicado": 9,
    "categoria_ml": "MCO1910",
    "seller_custom_field": "7702240012968",
    "user_product_id": "MCOU5696110713",
    "family_name": "Set Arqueologia Caja Grande",
    "origen": "catalogo",
    "creado": "2026-10-29T18:11:17",
-   "actualizado": "2026-12-02T10:54:26",
+   "actualizado": "2026-12-30T06:18:25",
    "desc_sha": "c3e6dcecff0a"
   },
   "7702240032027": {
@@ -12643,14 +12643,14 @@
    "permalink": "http://articulo.mercadolibre.com.co/MCO-4591158028-caja-loteria-las-letras-_JM",
    "estado": "active",
    "precio": 21600,
-   "stock_publicado": 54,
+   "stock_publicado": 44,
    "categoria_ml": "MCO1161",
    "seller_custom_field": "7707353151313",
    "user_product_id": "MCOU5696121511",
    "family_name": "Caja Loteria Las Letras",
    "origen": "catalogo",
    "creado": "2026-10-29T18:15:16",
-   "actualizado": "2026-12-23T18:59:15",
+   "actualizado": "2026-12-30T06:18:27",
    "desc_sha": "2675e1288206"
   },
   "7707353151801": {
